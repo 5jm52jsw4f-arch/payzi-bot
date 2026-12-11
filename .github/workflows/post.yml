@@ -1,0 +1,70 @@
+name: Payzi günlük paylaşım
+
+on:
+  schedule:            # Saatler UTC. Türkiye (UTC+3): 11:00, 13:30, 16:00, 19:00, 21:30
+    - cron: "0 8 * * *"
+    - cron: "30 10 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 16 * * *"
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Hangi gönderi? (all = 5 önizleme)"
+        type: choice
+        default: "all"
+        options: ["all", "0", "1", "2", "3", "4"]
+      dry_run:
+        description: "Deneme: paylaşma, sadece görselleri üret"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: payzi-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      GH_PAT: ${{ secrets.GH_PAT }}
+      AI_LABEL: "1"
+      SCHEDULE_CRON: ${{ github.event.schedule }}
+      TOKEN_OUT: ${{ runner.temp }}/newtoken
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Gönderiyi hazırla ve paylaş
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.dry_run }}" = "true" ]; then
+              python bot/post.py --slot "${{ inputs.slot }}" --dry-run
+            else
+              python bot/post.py --slot "${{ inputs.slot }}"
+            fi
+          else
+            python bot/post.py
+          fi
+      - name: Önizlemeleri kaydet
+        if: ${{ always() && github.event_name == 'workflow_dispatch' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: onizleme
+          path: preview/
+          if-no-files-found: ignore
+      - name: Yenilenen anahtarı kaydet (isteğe bağlı)
+        if: ${{ env.GH_PAT != '' && hashFiles(format('{0}/newtoken', runner.temp)) != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" --body "$(cat "$RUNNER_TEMP/newtoken")"
