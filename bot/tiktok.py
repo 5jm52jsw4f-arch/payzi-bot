@@ -1,28 +1,20 @@
 # -*- coding: utf-8 -*-
-"""Payzi Live – günlük TikTok paketi: 5 görsel + açıklama metni + telefonda açılan indirme sayfası.
+"""Payzi Live – günlük TikTok paketi: 5 hareketli video + açıklama metni + telefonda açılan indirme sayfası.
 TikTok'a otomatik paylaşım YOK (TikTok onayı gerekir); bu betik her sabah paketi hazırlar, paylaşımı kişi yapar.
-Çıktı: docs/index.html (GitHub Pages), docs/img/*.jpg ve docs/vid/*.mp4 (7 sn dikey video)
+Çıktı: docs/index.html (GitHub Pages), docs/img/*.jpg ve docs/vid/*.mp4 (8 sn hareketli dikey video)
 """
-import datetime as dt, html, os, pathlib, shutil, subprocess, sys
+import datetime as dt, html, os, pathlib, shutil, sys
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from post import pick, check_safe, texts_of, TR
-from render import render_many
+from video import render_videos
 
 TIMES = ["11:00", "13:30", "16:00", "19:00", "21:30"]
 TAGS = "#PayziLive #canlıyayın #yayıncı #payzi #canlıyayıncı"
 
 def tiktok_caption(it):
     return f"{it['cap']}\n\nDetaylar için profildeki linke bak.\n18+ | Başvuru koşulları geçerlidir.\n\n{TAGS}"
-
-def make_video(jpg, mp4, sure=7):
-    """Görseli yavaş yakınlaşan 1080x1920 dikey videoya çevirir (sessiz ses kanalıyla)."""
-    vf = ("scale=1188:2112,zoompan=z='min(zoom+0.0003,1.06)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-          f":d={sure*30}:s=1080x1920:fps=30,format=yuv420p")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(jpg), "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-                    "-t", str(sure), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
-                    "-c:a", "aac", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
 
 def main():
     date = dt.datetime.now(TR).date()
@@ -41,9 +33,7 @@ def main():
         fn = f"tiktok_{s+1}.jpg"
         jobs.append((it, img / fn))
         cards.append((s, fn, cap))
-    render_many(jobs, story=True)
-    for _, jpg in jobs:
-        make_video(jpg, vid / (jpg.stem + ".mp4"))
+    render_videos([(it, vid / (jpg.stem + ".mp4"), jpg) for it, jpg in jobs])
     h = []
     for s, fn, cap in cards:
         c = html.escape(cap)
