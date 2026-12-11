@@ -94,12 +94,17 @@ def body(it):
           + tags + cta(p, 150, 150, 75) + fine())
     raise ValueError(L)
 
-def page_html(it):
+def page_html(it, story=False):
     p = PAL[it["pal"]]
-    return ('<!doctype html><html lang="tr"><head><meta charset="utf-8">'
+    inner = ('<!doctype html><html lang="tr"><head><meta charset="utf-8">'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,800;0,900;1,800;1,900&display=swap">'
             '<style>body{margin:0}</style></head><body>'
-            f'<div style="position:relative;overflow:hidden;width:1080px;height:1350px;color:#fff;font-family:Montserrat,sans-serif;text-align:center;background:{p["bg"]}">{body(it)}</div></body></html>')
+            f'<div style="position:relative;overflow:hidden;width:1080px;height:1350px;color:#fff;font-family:Montserrat,sans-serif;text-align:center;background:{p["bg"]}">{body(it)}</div>')
+    head, tail = inner.split("<body>", 1)
+    poster = tail.replace("</body></html>", "")
+    if not story: return head + "<body>" + poster + "</body></html>"
+    # Hikaye: 1080x1920 tuval, poster ortada (üst/alt arayüz boşlukları korunur)
+    return (head + "<body>" + f'<div style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{p["bg"]}"><div style="position:absolute;left:0;top:285px">{poster}</div></div></body></html>')
 
 FIT_JS = """() => { document.querySelectorAll('[data-fw]').forEach(el => {
   const fw = parseFloat(el.dataset.fw); const cs = getComputedStyle(el);
@@ -111,13 +116,13 @@ FIT_JS = """() => { document.querySelectorAll('[data-fw]').forEach(el => {
   while (el.getBoundingClientRect().width > fw && fs > 16) { fs -= 2; el.style.fontSize = fs + 'px'; }
 }); }"""
 
-def render_many(jobs):
+def render_many(jobs, story=False):
     """jobs: [(item, out_path_jpg)]"""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        br = pw.chromium.launch(); pg = br.new_page(viewport={"width": 1080, "height": 1350})
+        br = pw.chromium.launch(); pg = br.new_page(viewport={"width": 1080, "height": 1920 if story else 1350})
         for it, out in jobs:
-            tmp = HERE / "_tmp.html"; tmp.write_text(page_html(it), encoding="utf-8")
+            tmp = HERE / "_tmp.html"; tmp.write_text(page_html(it, story), encoding="utf-8")
             pg.goto(tmp.as_uri()); pg.wait_for_load_state("networkidle")
             try: pg.evaluate("async()=>{await document.fonts.ready}")
             except Exception: pass
