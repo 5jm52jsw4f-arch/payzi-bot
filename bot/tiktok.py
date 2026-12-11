@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 """Payzi Live – günlük TikTok paketi: 5 hareketli video + açıklama metni + telefonda açılan indirme sayfası.
 TikTok'a otomatik paylaşım YOK (TikTok onayı gerekir); bu betik her sabah paketi hazırlar, paylaşımı kişi yapar.
-Çıktı: docs/index.html (GitHub Pages), docs/img/*.jpg ve docs/vid/*.mp4 (8 sn hareketli dikey video)
+Çıktı: docs/index.html (GitHub Pages), docs/img/*.jpg ve docs/vid/*.mp4 (13-20 sn sahneli dikey video)
 """
 import datetime as dt, html, os, pathlib, shutil, sys
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from post import pick, check_safe, texts_of, TR
-from video import render_videos
+from scenes import render_scene_videos
 
 TIMES = ["11:00", "13:30", "16:00", "19:00", "21:30"]
 TAGS = "#PayziLive #canlıyayın #yayıncı #payzi #canlıyayıncı"
@@ -33,7 +33,7 @@ def main():
         fn = f"tiktok_{s+1}.jpg"
         jobs.append((it, img / fn))
         cards.append((s, fn, cap))
-    render_videos([(it, vid / (jpg.stem + ".mp4"), jpg) for it, jpg in jobs])
+    render_scene_videos([(it, vid / (jpg.stem + ".mp4"), jpg) for it, jpg in jobs])
     h = []
     for s, fn, cap in cards:
         c = html.escape(cap)
