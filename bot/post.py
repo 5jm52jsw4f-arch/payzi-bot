@@ -16,6 +16,7 @@ sys.path.insert(0, str(HERE))
 from content import BANK
 from render import render_many
 
+STORY = os.environ.get("POST_FORMAT", "story") == "story"  # varsayılan: hikaye (1080x1920); "feed" = normal gönderi
 API_VER = os.environ.get("IG_API_VERSION", "v23.0")
 IG_USER_ID = os.environ.get("IG_USER_ID", "17841461669656021").strip()  # payzilive hesap numarası (gizli değil)
 GRAPH = f"https://graph.facebook.com/{API_VER}"  # main() içinde anahtar türüne göre ayarlanır
@@ -113,7 +114,7 @@ def main():
             jobs.append((it, ROOT / "preview" / f"{date}_slot{s}.jpg"))
             (ROOT / "preview" / f"{date}_slot{s}.txt").parent.mkdir(exist_ok=True)
             (ROOT / "preview" / f"{date}_slot{s}.txt").write_text(caption_of(it), encoding="utf-8")
-        render_many(jobs); print("5 görsel preview/ klasörüne yazıldı."); return
+        render_many(jobs, story=STORY); print("5 görsel preview/ klasörüne yazıldı."); return
 
     slot = int(a.slot); it = pick(date, slot)
     cap = caption_of(it); check_safe(texts_of(it))
@@ -121,7 +122,7 @@ def main():
     img = ROOT / "posted" / f"{name}.jpg"; done = ROOT / "posted" / f"{name}.done"
 
     if a.dry_run:
-        out = ROOT / "preview" / f"{name}.jpg"; render_many([(it, out)])
+        out = ROOT / "preview" / f"{name}.jpg"; render_many([(it, out)], story=STORY)
         (ROOT / "preview" / f"{name}.txt").write_text(cap, encoding="utf-8")
         print("Önizleme hazır:", out); return
 
@@ -136,7 +137,7 @@ def main():
     GRAPH = f"https://graph.instagram.com/{API_VER}" if token.startswith("IG") else f"https://graph.facebook.com/{API_VER}"
     token = refresh_token(token)
 
-    render_many([(it, img)])
+    render_many([(it, img)], story=STORY)
     repo = os.environ["GITHUB_REPOSITORY"]; branch = os.environ.get("GITHUB_REF_NAME", "main")
     sh("git", "config", "user.name", "payzi-bot"); sh("git", "config", "user.email", "payzi-bot@users.noreply.github.com")
     prune(); sh("git", "add", "-A", "posted")
@@ -151,7 +152,9 @@ def main():
     else:
         uid = IG_USER_ID; me = ig("GET", uid, params={"fields": "username", "access_token": token})
     print("Hesap:", me.get("username"))
-    params = {"image_url": url, "caption": cap, "access_token": token}
+    params = {"image_url": url, "access_token": token}
+    if STORY: params["media_type"] = "STORIES"
+    else: params["caption"] = cap
     if os.environ.get("AI_LABEL") == "1": params["is_ai_generated"] = "true"
     try:
         c = ig("POST", f"{uid}/media", data=params)
