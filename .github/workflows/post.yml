@@ -35,9 +35,10 @@ jobs:
       GH_PAT: ${{ secrets.GH_PAT }}
       AI_LABEL: "1"
       SCHEDULE_CRON: ${{ github.event.schedule }}
-      TOKEN_OUT: ${{ runner.temp }}/newtoken
     steps:
       - uses: actions/checkout@v4
+      - name: Hazırlık
+        run: echo "TOKEN_OUT=$RUNNER_TEMP/newtoken" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
