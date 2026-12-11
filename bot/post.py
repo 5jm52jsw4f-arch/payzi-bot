@@ -130,6 +130,8 @@ def main():
 
     token = os.environ.get("IG_TOKEN", "").strip()
     if not token: raise SystemExit("IG_TOKEN tanımlı değil.")
+    token = "".join(token.split())
+    print(f"Anahtar kontrolü: uzunluk={len(token)}, başlangıç={token[:3]}")
     global GRAPH
     GRAPH = f"https://graph.instagram.com/{API_VER}" if token.startswith("IG") else f"https://graph.facebook.com/{API_VER}"
     token = refresh_token(token)
