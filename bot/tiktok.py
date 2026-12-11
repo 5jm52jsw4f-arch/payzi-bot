@@ -3,7 +3,7 @@
 TikTok'a otomatik paylaşım YOK (TikTok onayı gerekir); bu betik her sabah paketi hazırlar, paylaşımı kişi yapar.
 Çıktı: docs/index.html (GitHub Pages), docs/img/*.jpg ve docs/vid/*.mp4 (13-20 sn sahneli dikey video)
 """
-import datetime as dt, html, os, pathlib, shutil, sys
+import datetime as dt, html, os, pathlib, re, shutil, sys
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
@@ -14,7 +14,9 @@ TIMES = ["11:00", "13:30", "16:00", "19:00", "21:30"]
 TAGS = "#PayziLive #canlıyayın #yayıncı #payzi #canlıyayıncı"
 
 def tiktok_caption(it):
-    return f"{it['cap']}\n\nDetaylar için profildeki linke bak.\n18+ | Başvuru koşulları geçerlidir.\n\n{TAGS}"
+    cap = re.sub(r"Linki almak için DM['’]den LİNK yazman yeterli\.", "Linki profilde bulabilirsin.", it["cap"])
+    cap = re.sub(r"DM['’]den LİNK yaz\w*", "profildeki linke bak", cap)
+    return f"{cap}\n\nDetaylar için profildeki linke bak.\n18+ | Başvuru koşulları geçerlidir.\n\n{TAGS}"
 
 def main():
     date = dt.datetime.now(TR).date()
