@@ -1,0 +1,39 @@
+name: Payzi haftalık rapor
+
+on:
+  schedule:            # Pazartesi 03:00 UTC = Türkiye 06:00
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: payzi-rapor
+  cancel-in-progress: false
+
+jobs:
+  rapor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: pip install requests==2.32.3
+      - name: Raporu hazırla
+        run: python bot/rapor.py
+      - name: Kaydet
+        run: |
+          git config user.name payzi-bot
+          git config user.email payzi-bot@users.noreply.github.com
+          git add -A docs
+          if [ -n "$(git status --porcelain docs)" ]; then
+            git commit -m "Haftalık rapor"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
