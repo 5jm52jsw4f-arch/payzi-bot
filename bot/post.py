@@ -17,7 +17,8 @@ from content import BANK
 from render import render_many
 
 API_VER = os.environ.get("IG_API_VERSION", "v23.0")
-GRAPH = f"https://graph.instagram.com/{API_VER}"
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841461669656021").strip()  # payzilive hesap numarası (gizli değil)
+GRAPH = f"https://graph.facebook.com/{API_VER}"  # main() içinde anahtar türüne göre ayarlanır
 START = dt.date(2026, 12, 12)          # içerik döngüsünün başladığı gün
 TR = ZoneInfo("Europe/Istanbul")
 # GitHub Actions cron (UTC) -> gönderi sırası. Türkiye saati: 11:00, 13:30, 16:00, 19:00, 21:30
@@ -67,6 +68,8 @@ def ig(method, path, **kw):
     return j
 
 def refresh_token(token):
+    if not token.startswith("IG"):
+        print("Süresiz sistem anahtarı: yenileme gerekmiyor."); return token
     try:
         r = requests.get("https://graph.instagram.com/refresh_access_token",
                          params={"grant_type": "ig_refresh_token", "access_token": token}, timeout=30).json()
@@ -127,6 +130,8 @@ def main():
 
     token = os.environ.get("IG_TOKEN", "").strip()
     if not token: raise SystemExit("IG_TOKEN tanımlı değil.")
+    global GRAPH
+    GRAPH = f"https://graph.instagram.com/{API_VER}" if token.startswith("IG") else f"https://graph.facebook.com/{API_VER}"
     token = refresh_token(token)
 
     render_many([(it, img)])
@@ -138,8 +143,12 @@ def main():
     url = f"https://raw.githubusercontent.com/{repo}/{branch}/posted/{name}.jpg"
     if not wait_url(url): raise SystemExit(f"Görsel adresi açılmıyor (depo herkese açık mı?): {url}")
 
-    me = ig("GET", "me", params={"fields": "user_id,username", "access_token": token})
-    uid = me.get("user_id") or me.get("id"); print("Hesap:", me.get("username"))
+    if token.startswith("IG"):
+        me = ig("GET", "me", params={"fields": "user_id,username", "access_token": token})
+        uid = me.get("user_id") or me.get("id")
+    else:
+        uid = IG_USER_ID; me = ig("GET", uid, params={"fields": "username", "access_token": token})
+    print("Hesap:", me.get("username"))
     params = {"image_url": url, "caption": cap, "access_token": token}
     if os.environ.get("AI_LABEL") == "1": params["is_ai_generated"] = "true"
     try:
