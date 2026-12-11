@@ -17,7 +17,22 @@ def t(txt, size, style="", anim="up", k=0, color=None):
 def im(src, w, anim="pop", k=0, idle="float", extra=""):
     return f'<img src="{src}" data-in="{anim}" data-k="{k}" data-idle="{idle}" style="width:{w}px;filter:drop-shadow(0 0 50px var(--fr));{extra}">'
 
+def clean(s):
+    return (s.replace("DM’den LİNK yaz, linki gönderelim", "Linki profilde bulabilirsin")
+             .replace("DM’den LİNK yaz, gönderelim", "Linki profilde bulabilirsin")
+             .replace("için DM’den LİNK yaz", "için profildeki linke bak")
+             .replace("DM’den LİNK yaz", "Profildeki linke bak"))
+
+def clean_item(it):
+    it = dict(it)
+    for k in ("l1", "l2", "sub"):
+        if it.get(k): it[k] = clean(it[k])
+    if it.get("cards"): it["cards"] = [(clean(a), clean(b)) for a, b in it["cards"]]
+    if it.get("pills"): it["pills"] = [clean(x) for x in it["pills"]]
+    return it
+
 def build(it):
+    it = clean_item(it)
     p = PAL[it["pal"]]; L = it["layout"]; l1, l2 = it["l1"], it["l2"]
     W = WHITE.format(fr=p["frame"]); G = GOLD.format(hi=p["hi"])
     sc = []  # (dur, html)
@@ -50,8 +65,7 @@ def build(it):
         sc.append((4.0, im(PANDA, 430, "pop", 0) + pl))
     # 4) final
     sc.append((3.6, im(LOGO_WIDE, 760, "pop", 0)
-        + im(PANDA, 560, "pop", 1)
-        + f'<div class="cta" data-in="up" data-k="3" data-idle="pulse" style="font-size:78px;font-weight:900;font-style:italic;color:{p["btnfg"]};background:{p["btn"]};border:6px solid {p["btnb"]};border-radius:90px;padding:36px 60px;box-shadow:0 0 70px {p["btnb"]};white-space:nowrap">DM’den LİNK yaz</div>'
+        + im(PANDA, 700, "pop", 1)
         + t(FINE_TXT, 34, f"color:{p['sub']};font-weight:600;font-style:normal", "up", 5)))
     return p, sc
 
