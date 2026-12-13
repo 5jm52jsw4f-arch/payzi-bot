@@ -7,7 +7,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import post
 from post import pick, check_safe, texts_of, TR, ig, sh
-from scenes import render_scene_videos
+from scenes_pro import render_pro_videos as render_scene_videos
 
 TAGS = ("#PayziLive #canlıyayın #yayıncı #canlıyayıncı #payzi #reels #keşfet #yayıncılık "
         "#içerikÜretici #canlıyayınTürkiye #yayıncıOl #tiktokturkiye")
