@@ -8,7 +8,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 from post import pick, check_safe, texts_of, TR
-from scenes import render_scene_videos
+from scenes_pro import render_pro_videos as render_scene_videos
 
 TIMES = ["11:00", "13:30", "16:00", "19:00", "21:30"]
 TAGS = "#PayziLive #canlıyayın #yayıncı #payzi #canlıyayıncı"
