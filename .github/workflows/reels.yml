@@ -1,0 +1,39 @@
+name: Payzi Reels
+
+on:
+  schedule:            # UTC. Türkiye: 12:30 ve 20:00
+    - cron: "30 9 * * *"
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "Hangi reel? (0 veya 1)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: payzi-reels
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Reels hazırla ve paylaş
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then R="${{ inputs.reel }}";
+          elif [ "${{ github.event.schedule }}" = "30 9 * * *" ]; then R=0; else R=1; fi
+          python bot/reels.py "$R"
