@@ -39,7 +39,8 @@ def check_safe(text):
 def pick(date, slot):
     n = (date - START).days
     n = n if n >= 0 else 0
-    return BANK[(n * 5 + slot) % len(BANK)]
+    it = BANK[(n * 5 + slot) % len(BANK)]
+    return dict(it, v=(n + slot * 2) % 10)   # v: arka plan deseni (10 farklı görünüm)
 
 def caption_of(it):
     return (f"{it['cap']}\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n{HASHTAGS}")
