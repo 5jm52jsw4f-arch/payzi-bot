@@ -1,0 +1,85 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(font/bricolage-grotesque-latin-ext-wght-normal.woff2);font-weight:200 800;unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:B;src:url(font/bricolage-grotesque-latin-wght-normal.woff2);font-weight:200 800;unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:O;src:url(font/onest-latin-ext-wght-normal.woff2);font-weight:100 900;unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:O;src:url(font/onest-latin-wght-normal.woff2);font-weight:100 900;unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;font-family:O,'Noto Color Emoji',sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+.a{position:absolute}#s{position:absolute;inset:0;overflow:hidden;background:#150b28}
+.h{font-family:B;font-weight:800;letter-spacing:-.022em;word-spacing:.05em;line-height:1.02;text-align:center;left:0;right:0}
+.l{display:block;overflow:hidden;padding:.08em .1em .16em;margin:-.08em 0 -.16em;white-space:pre}.l>span{display:inline-block}
+.cam{background:rgba(24,12,44,.58);border:2px solid rgba(255,255,255,.14);border-radius:26px;display:flex;align-items:center;gap:16px;height:72px;padding:0 26px;font-weight:600;font-size:36px;font-variant-numeric:tabular-nums}
+.cb{display:flex;align-items:center;gap:20px;background:rgba(20,10,38,.78);border:2px solid rgba(255,255,255,.12);border-radius:30px;padding:16px 32px 16px 18px;font-size:40px;font-weight:500;width:max-content;margin-top:16px}
+.av{width:58px;height:58px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:700;font-size:28px}
+</style><div id="s"></div><script>
+const TM={gece:{st:'studyo_gece',v:'#d9b3ff',k:'18,8,36',son:'Yayında\nbuluşalım'},ramazan:{st:'studyo_ramazan',v:'#ffd08a',k:'38,8,22',son:'İftardan sonra\nbuluşalım'},bahar:{st:'studyo_bahar',v:'#ffe08a',k:'4,34,38',son:'Yayında\nbuluşalım'}};let Q;
+const S=document.getElementById('s');let V,T=[],tot=0;
+const cl=x=>Math.max(0,Math.min(1,x)),ex=x=>{x=cl(x);return x==1?1:1-Math.pow(2,-10*x)},io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=cl(x);return 1+1.9*Math.pow(x-1,3)+.9*Math.pow(x-1,2)};
+const im=(p,w,st)=>`<img class="a" src="${p}.png" style="width:${w}px;${st}">`;
+const olc=(t,b,m=900)=>{const x=document.createElement('canvas').getContext('2d');x.font='800 100px B';return Math.min(b,100*m/Math.max(...t.split('\n').map(l=>x.measureText(l).width*.985)))};
+// satır satır maskeli giriş; g<0 ise tam görünür
+const yz=(t,fs,top,g,renk,son)=>{const L=t.split('\n');return `<div class="a h" style="top:${top}px;font-size:${fs}px;color:${renk}">${L.map((l,j)=>`<span class="l"><span style="transform:translateY(${g===-1?0:(1-ex((g-j*.09)/.6))*115}%);${son&&j==L.length-1?`color:${son}`:''}">${l}</span></span>`).join('')}</div>`};
+const ust=(k)=>`<img class="a" src="logo_wide.png" style="left:56px;top:96px;width:250px"><div class="a" style="right:64px;top:122px;font-weight:700;font-size:34px;color:${k};border:3px solid ${k};border-radius:30px;padding:6px 20px">18+</div>`;
+function init(v){V=v;Q=TM[v.tema];let ds=v.tip=='s'?[2.7,2.3,2.3,3.2]:v.tip=='l'?[2.4,...v.c.flatMap(_=>[2.0,2.5]),2.5]:v.tip=='m'?[2.0,...v.b.map(x=>x.d),2.4]:[2.4,...v.c.map(_=>2.6),2.7];T=[];tot=0;for(const d of ds){T.push([tot,d]);tot+=d}return {tot,cuts:T.map(x=>x[0])}}
+const golge=(x,y,w,o)=>`<div class="a" style="left:${x-w/2}px;top:${y-w*.075}px;width:${w}px;height:${w*.15}px;border-radius:50%;background:radial-gradient(closest-side,rgba(48,18,96,${o}),rgba(48,18,96,0))"></div>`;
+const cta=(u,k)=>`<div class="a" style="left:0;right:0;top:${k};text-align:center"><div style="display:inline-block;background:#6a2cf0;color:#fff;font-weight:700;font-size:52px;border-radius:30px;padding:24px 50px;transform:scale(${.7+.3*bk((u-.45)/.45)});opacity:${ex((u-.45)/.25)}">DM’den LİNK yaz</div></div>`;
+function fon(t,ic){const f='fon_'+V.fon,z=1+.045*t/tot;return `<div class="a" style="inset:0;transform:scale(${z});transform-origin:50% 72%"><img class="a" src="${f}.jpg" style="inset:0;width:1080px">${ic}</div>`}
+function draw(t){let i=T.findIndex(([a,d])=>t<a+d);if(i<0)i=T.length-1;const u=t-T[i][0],d=T[i][1],n=T.length,sonmu=i==n-1;let h='';
+const D='#1f1038',M='#6a2cf0';
+
+if(V.tip=='s'){const A='#6a2cf0',B='#ff7f6b',c=V.c,w=[.5,.68,.32,.5],o=i?w[i-1]:.5,bl=o+(w[i]-o)*io(u/.6),X=1080*bl;
+ const yan=(j)=>{const L=j?X:0,W=j?1080-X:X,ak=i==0||sonmu?.5:(i-1==j?1:0),bu=390*(.62+.38*cl((W/1080-.32)/.36))*(sonmu?1+.05*Math.max(0,Math.sin(t*6+j*3.14)):1),cx=L+W/2;
+  return `<div class="a" style="left:${L}px;top:0;width:${W}px;height:1920px;background:${j?B:A};overflow:hidden"><div class="a" style="left:0;right:0;top:640px;text-align:center;font-family:B;font-weight:800;font-size:${300+260*(W/1080)}px;line-height:1;color:rgba(255,255,255,.17)">${j?'B':'A'}</div></div>
+  <div class="a" style="left:${cx-bu*.56}px;width:${bu*1.12}px;top:${1215-bu*.56}px;height:${bu*1.12}px;border-radius:50%;background:#fff"></div>${im('i_'+c[j][1],bu*1.12,`left:${cx-bu*.56}px;top:${1215-bu*.56+Math.sin(t*2.2+j*2)*12}px;filter:drop-shadow(0 26px 24px rgba(30,8,70,.35))`)}
+  <div class="a h" style="left:${L+10}px;right:auto;width:${W-20}px;top:1455px;font-size:${olc(c[j][0],i&&!sonmu&&ak?104:78,Math.min(W-50,560))}px;color:${j?'#2a0d1c':'#fff'};white-space:pre">${c[j][0]}</div>`};
+ h=yan(0)+yan(1)+`<div class="a" style="left:0;right:0;top:0;height:620px;background:#fff;border-radius:0 0 70px 70px"></div>`+ust(D);
+ h+=sonmu?yz('A mı, B mi?\nYorumlara yaz',116,265,u-.05,D,M):yz(V.kanca,olc(V.kanca,122,880),V.kanca.includes('\n')?265:330,-1,D,M);
+ if(sonmu)h+=`<div class="a" style="left:0;right:0;top:1740px;text-align:center;font-weight:600;font-size:32px">18+ | Başvuru koşulları geçerlidir</div>`;
+}else if(V.tip=='l'){
+ const kap=()=>fon(t,golge(330,1392,360,.5)+golge(750,1392,360,.5)+im('i_carpi',470,`left:${95}px;top:${860+Math.sin(t*2.2)*10}px;transform:rotate(-7deg)`)+im('i_tik',470,`left:${515}px;top:${860+Math.sin(t*2.2+1.6)*10}px;transform:rotate(5deg)`))+ust(D)+yz(V.kanca,olc(V.kanca,122,880),V.kanca.split('\n').length>2?290:350,-1,D,M);
+ const sah=(k,uu)=>{const p=V.c[k>>1],d=k%2,z=p[d],C=d?'#6a2cf0':'#ff7f6b',R=d?'#fff':'#2a0d1c',sl=!d?ex((uu-.95)/.45):0,fs=olc(z,136,880),n=z.split('\n').length;
+  return `<div class="a" style="inset:0;background:${C}"></div><div class="a" style="left:-160px;top:${1000-uu*14}px;width:1400px;height:1400px;border-radius:50%;background:rgba(255,255,255,.13)"></div>`+ust(R)+`<div class="a" style="left:0;right:0;top:225px;text-align:center;font-weight:600;font-size:40px;color:${R};opacity:.85">${V.kanca.replaceAll('\n',' ')}</div>`
+  +`<div class="a h" style="top:395px;font-size:74px;color:${R};opacity:${ex((uu-.1)/.3)*.75}">${d?'Doğru':'Yanlış'}</div>`+yz(z,fs,500,uu-.15,R)+(sl?z.split('\n').map((l,j)=>{const x=document.createElement('canvas').getContext('2d');x.font=`800 ${fs}px B`;const W=x.measureText(l).width;return `<div class="a" style="left:${540-W/2-16}px;top:${500+fs*(.57+j*1.02)}px;width:${(W+32)*cl(sl*n-j)}px;height:12px;border-radius:6px;background:#fff"></div>`}).join(''):'')
+  +`<div class="a" style="left:270px;top:940px;width:540px;height:540px;border-radius:50%;background:#fff;transform:scale(${bk(uu/.45)})"></div>`+im(d?'i_tik':'i_carpi',620,`left:230px;top:${900+Math.sin(t*2.2)*10}px;transform:scale(${.55+.45*bk((uu-.1)/.5)}) rotate(${d?4:-6}deg);filter:drop-shadow(0 34px 30px rgba(30,8,70,.35))`)};
+ const kat=(x)=>x==0?kap():x==n-1?null:sah(x-1,x==i?u:T[x][1]);
+ if(sonmu)h=fon(t,golge(540,1392,640,.55)+im('n',660,`left:210px;top:${760+Math.sin(t*2.2)*4}px`))+ust(D)+yz('Başka ne\nmerak ediyorsun?',olc('merak ediyorsun?',112,880),300,u-.05,D,M)+cta(u,'565px')+`<div class="a" style="left:0;right:0;top:1705px;text-align:center;color:${D};font-weight:600;font-size:34px">18+ | Başvuru koşulları geçerlidir</div>`;
+ else h=kat(i);
+ if(i>0&&u<.5)h=(kat(i-1))+`<div class="a" style="inset:0;clip-path:circle(${io(u/.5)*1500}px at 50% 62%)">${h}</div>`;
+}else if(V.tip=='q'){let ic='';const pd=(p,x,o)=>golge(540+x,1392,640,.55*o)+im(p,660,`left:${210+x}px;top:${760+Math.sin(t*2.2)*4}px;transform:rotate(${Math.sin(t*1.7)*1.1}deg);transform-origin:50% 95%;filter:drop-shadow(0 6px 14px rgba(60,20,120,.25))`);
+ const ob=(a,x,e)=>{const y=Math.sin(t*2)*12;return golge(540+x,1390,430-y*3,.5)+im('i_'+a,640,`left:${220+x}px;top:${745+y}px;transform:rotate(${x*.03}deg) scale(${e})`)};
+ const g=io(u/.55),p=io((u-d+.0)/.55);
+ const bas=V.resmi?(x=>ob('yildiz',x,1)):(x=>pd('n',x,1));if(i==0)ic=bas(0);
+ else{const onc=i==1?bas(-1150*g):ob(V.c[i-2][2],-1150*g,1);ic=(g<1?onc:'')+(sonmu?bas(1150*(1-g)):ob(V.c[i-1][2],1150*(1-g),.9+.1*bk((u-.2)/.6)))}
+ h=fon(t,ic)+ust(D);
+ if(i==0){const L=V.kanca.split('\n').length;h+=yz(V.kanca,olc(V.kanca,118,880),L>2?290:350,-1,D,M)}
+ else if(sonmu&&V.sade)h+=yz(V.resmi?'Saygı ve\nminnetle':'Payzi Live\nailesinden',124,330,u-.12,D,M);
+ else if(sonmu){h+=yz('Aklında başka\nsoru mu var?',112,300,u-.12,D,M)+cta(u,'565px')+`<div class="a" style="left:0;right:0;top:1705px;text-align:center;color:${D};font-weight:600;font-size:34px">18+ | Başvuru koşulları geçerlidir</div>`}
+ else{const c=V.c[i-1],tek=!c[1].includes('\n');
+  h+=`<div class="a" style="left:0;right:0;top:${tek?345:300}px;text-align:center;font-weight:600;font-size:50px;color:${M};opacity:${ex((u-.12)/.4)};transform:translateY(${(1-ex((u-.12)/.5))*24}px)">${c[0]}</div>`+yz(c[1],olc(c[1],128,880),tek?430:380,u-.2,D);}
+ h+=`<div class="a" style="left:390px;top:232px;width:300px;display:flex;gap:12px;opacity:${i==0||sonmu?0:1}">${V.c.map((_,j)=>`<div style="flex:1;height:8px;border-radius:4px;background:rgba(31,16,56,.16);overflow:hidden"><div style="height:8px;border-radius:4px;background:${M};width:${j<i-1?100:j==i-1?100*cl(u/d):0}%"></div></div>`).join('')}</div>`;
+}else{const b=i&&!sonmu?V.b[i-1]:{p:i?'n':V.b[0].p},f=b.fx||'';let x=0,y=Math.sin(t*2.4)*4,r=Math.sin(t*1.8)*1,cam=`scale(${1.02+.035*u/d})`,fl='',gece=/^0[2-4]:|^23:/.test(b.saat||'');
+ if(f=='shake')cam=`translate(${Math.sin(u*62)*14*(1-ex(u/.7))}px,${Math.cos(u*55)*10*(1-ex(u/.7))}px) scale(${1.06+.03*u/d})`;
+ if(f=='zoom')cam=`scale(${1.02+.11*ex(u/.5)})`;
+ if(f=='dans'){x=Math.sin(u*8)*46;r=Math.sin(u*8)*8;y=-Math.abs(Math.sin(u*8))*34}
+ if(f=='konfeti'){y=-Math.abs(Math.sin(u*6.5))*42*(1-cl((u-2.2)/1));r=Math.sin(u*6.5)*3}
+ if(f=='zzz'){r=7*io(u/1.4);y=14*io(u/1.4)+Math.sin(u*1.8)*5}
+ const dn=f=='donma';if(dn){x=0;y=0;r=-3;cam='scale(1.05)';fl='filter:blur(7px) saturate(.45) brightness(.75);'}else if(gece)fl='filter:brightness(.88) saturate(.9);';
+ const pz=b.p;
+ h=`<div class="a" style="inset:0;${fl}"><div class="a" style="inset:0;transform:${cam};transform-origin:50% 60%"><img class="a" src="${Q.st}.jpg" style="inset:0;width:1080px">
+ ${im(pz,640,`left:${230+x}px;top:${1478-0}px;transform:scaleY(-1) rotate(${-r}deg);opacity:.16;filter:blur(5px);-webkit-mask-image:linear-gradient(transparent 72%,#000)`)}${golge(540+x,1478,640,1)}
+ ${im(pz,640,`left:${230+x}px;top:${850+y}px;transform:rotate(${r}deg);transform-origin:50% 92%;filter:brightness(.96) contrast(1.04) drop-shadow(0 0 3px rgba(224,160,255,.75)) drop-shadow(0 0 26px rgba(170,80,255,.35))`)}<img class="a" src="${Q.st}.jpg" style="inset:0;width:1080px;clip-path:polygon(0 48%,13.5% 48%,14.5% 81%,0 81%)"></div></div>
+ <div class="a" style="inset:0;background:linear-gradient(rgba(${Q.k},.82),rgba(${Q.k},.5) 30%,rgba(${Q.k},0) 48%,rgba(${Q.k},0) 74%,rgba(${Q.k},.75))"></div>`;
+ if(i==0)h+=ust('#fff')+yz(V.kanca,olc(V.kanca,122,900),V.kanca.split('\n').length>2?290:350,-1,'#fff',Q.v);
+ else if(sonmu)h+=ust('#fff')+yz(V.son||Q.son,olc(V.son||Q.son,132,900),290,u-.05,'#fff',Q.v)+cta(u,'605px')+`<div class="a" style="left:0;right:0;top:1625px;text-align:center;font-weight:600;font-size:34px;opacity:.9">18+ | Başvuru koşulları geçerlidir</div>`;
+ else{
+ if(b.saat)h+=`<div class="a" style="left:64px;top:245px;display:flex;gap:14px">${b.canli?`<div class="cam" style="background:#e5264b;border-color:transparent;font-weight:700"><span style="width:16px;height:16px;border-radius:50%;background:#fff;opacity:${dn?1:.35+.65*(Math.cos(t*5)*.5+.5)}"></span>CANLI</div>`:""}<div class="cam">${b.saat}</div>${b.canli?`<div class="cam"><svg width="44" height="30" viewBox="0 0 44 30" fill="none" stroke="#fff" stroke-width="3.4"><path d="M2 15C9 4 16 2 22 2s13 2 20 13C35 26 28 28 22 28S9 26 2 15Z"/><circle cx="22" cy="15" r="6"/></svg>${b.izl}</div>`:''}</div>`;
+ if(b.pil)h+=`<div class="a cam" style="right:64px;top:245px"><span style="width:52px;height:28px;border:3px solid #fff;border-radius:8px;padding:3px;display:block"><span style="display:block;height:16px;width:7px;border-radius:2px;background:#ff5a5f"></span></span>${b.pil}</div>`;
+ if(b.liste){const L=b.liste;h+=`<div class="a" style="left:190px;top:${L.length>1?245:330}px;width:700px;background:rgba(24,12,44,.62);border:2px solid rgba(255,255,255,.14);border-radius:40px;padding:26px 44px">${L.map((z,j)=>{const g=(u-.2-j*.45);return `<div style="display:flex;align-items:center;gap:26px;height:88px;font-weight:600;font-size:50px;opacity:${.35+.65*ex(g/.3)}"><svg width="54" height="54" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="${g>0?'#8b4dff':'none'}" stroke="${g>0?'#8b4dff':'#fff'}" stroke-width="3"/><path d="M15 28l8 8 16-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40" stroke-dashoffset="${40*(1-ex(g/.4))}"/></svg>${z}</div>`}).join('')}</div>`}
+ if(b.soz){const tek=!b.soz.includes('\n'),fs=olc(b.soz,b.fx=='shake'||b.fx=='dans'||b.fx=='zoom'?112:92,900),g=u-(b.liste?b.liste.length*.45+.1:.05);h+=yz(b.soz,fs,b.liste?(b.liste.length>1?600:510):tek?500:440,g<0?0:g,'#fff')}
+ if(b.yan){const g=ex(u/.35);h+=`<div class="a" style="right:70px;top:400px;transform:translateX(${(1-g)*800}px);display:flex;align-items:center;gap:34px"><div class="h" style="color:#ff9a86;font-size:150px;line-height:.95;text-align:right;white-space:pre">${b.yan}</div><svg width="90" height="220" viewBox="0 0 90 220" fill="none" stroke="#ff9a86" stroke-width="12" stroke-linecap="round">${[0,1,2].map(j=>`<path d="M${78-j*30} ${20+j*30}Q${48-j*24} 110 ${78-j*30} ${200-j*30}" opacity="${.25+.75*(Math.sin(u*14+j*1.6)*.5+.5)}"/>`).join('')}</svg></div>`}
+ if(b.yukle)h+=`<svg class="a" style="left:465px;top:430px" width="150" height="150" viewBox="0 0 150 150" fill="none" stroke-width="10" stroke-linecap="round"><circle cx="75" cy="75" r="62" stroke="rgba(255,255,255,.2)"/><path d="M75 13a62 62 0 0 1 62 62" stroke="#fff" transform="rotate(${t*330} 75 75)"/></svg><div class="a" style="left:0;right:0;top:620px;text-align:center;font-weight:600;font-size:56px">Bağlanıyor…</div>`;
+ if(b.chat)h+=`<div class="a" style="z-index:5;left:64px;bottom:${1920-1610}px">${b.chat.map((z,j)=>{const pv=V.b[i-2]&&V.b[i-2].chat||[],g=pv.includes(z)?1:ex((u-.7-j*.75)/.45);return g<=0?'':`<div style="height:${110*g}px;opacity:${g};transform:translateX(${(1-g)*-60}px)"><div class="cb"><span class="av" style="background:${['#ff8f7a','#8b4dff'][j%2]}">${['E','M'][j%2]}</span>${z}</div></div>`}).join('')}</div>`;
+ if(f=='zzz')for(let j=0;j<3;j++){const z=((u*.42+j/3)%1);h+=`<div class="a" style="font-family:B;font-weight:800;left:${770+z*80}px;top:${900-z*380}px;font-size:${60+z*90}px;color:#e8d4ff;opacity:${Math.sin(z*3.14)*.9}">z</div>`}
+ if(f=='konfeti')for(let j=0;j<60;j++){const yy=-80+u*(420+(j*71)%420)-((j*97)%700);h+=`<div class="a" style="left:${(j*223)%1080+Math.sin(u*3+j)*36}px;top:${yy}px;width:16px;height:${26+j%3*6}px;border-radius:3px;background:${['#ffd9a0','#ff8f7a','#b98cff','#fff'][j%4]};transform:rotate(${u*160+j*40}deg) scaleY(${Math.cos(u*7+j)})"></div>`}
+ }}
+S.innerHTML=h}
+</script>

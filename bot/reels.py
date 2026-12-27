@@ -30,6 +30,11 @@ def main():
     # planli/ klasöründe bu gün ve sıra için hazır video varsa o paylaşılır, yoksa eski düzen sürer
     plan = ROOT / "planli" / "icerik.json"; hazir = ROOT / "planli" / f"{name}.mp4"
     kayit = json.loads(plan.read_text(encoding="utf-8")).get(name) if plan.exists() and hazir.exists() else None
+    # 3 aylık plan: içerik planli/uc_ay.json'da, video paylaşım günü bot/tasarim ile üretilir
+    uc = ROOT / "planli" / "uc_ay.json"; tasarim = None
+    if not kayit and uc.exists():
+        tasarim = json.loads(uc.read_text(encoding="utf-8")).get(name)
+        if tasarim: kayit = {"cap": tasarim["metin"], "kanca": json.dumps(tasarim, ensure_ascii=False), "saat": tasarim["saat"]}
     if kayit: cap = kayit["cap"]; check_safe(kayit["kanca"] + " " + cap)
     else: check_safe(texts_of(it) + " " + cap)
     d = ROOT / "reels"; d.mkdir(exist_ok=True)
@@ -38,7 +43,10 @@ def main():
     token = os.environ.get("IG_TOKEN", "").strip()
     if not token: raise SystemExit("IG_TOKEN yok")
     post.GRAPH = f"https://graph.instagram.com/{post.API_VER}" if token.startswith("IG") else f"https://graph.facebook.com/{post.API_VER}"
-    if kayit: shutil.copyfile(hazir, mp4)
+    if tasarim:
+        from tasarim.uret import render
+        render(tasarim, mp4)
+    elif kayit: shutil.copyfile(hazir, mp4)
     else: render_scene_videos([(it, mp4, d / f"{name}.jpg")])
     (d / f"{name}.jpg").unlink(missing_ok=True)
     # eski videoları temizle (7 gün)

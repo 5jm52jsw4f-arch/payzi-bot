@@ -1,0 +1,37 @@
+name: Tasarım denemesi (paylaşmaz)
+
+on:
+  push:
+    paths: ["bot/tasarim/**", "requirements.txt", ".github/workflows/tasarim-deneme.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deneme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg fonts-noto-color-emoji
+      - name: Bir video üret
+        run: |
+          cd bot && python - <<'P'
+          import json
+          from tasarim.uret import render
+          v = json.load(open("../planli/uc_ay.json", encoding="utf-8"))["2027-01-05_reel0"]
+          render(v, "/tmp/deneme.mp4", "/tmp/deneme.jpg")
+          P
+          ffprobe -v error -show_entries stream=codec_name,width,height,duration -of compact /tmp/deneme.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deneme
+          path: /tmp/deneme.*

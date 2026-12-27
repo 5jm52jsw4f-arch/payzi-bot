@@ -1,0 +1,5361 @@
+{
+"2027-01-04_reel0": {
+"tip": "q",
+"kanca": "İzleyiciyle nasıl\nsohbet başlatılır?",
+"cap": "Sohbet bir selamla başlar 👋 Sen yayına girince ilk ne yazarsın?",
+"c": [
+[
+"İlk cümle",
+"Adıyla\nselam ver",
+"kisi"
+],
+[
+"Sonra",
+"Basit bir\nsoru sor",
+"soru"
+],
+[
+"Devamında",
+"Cevabına\nyorum yap",
+"balon"
+]
+],
+"id": "2027-01-04_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Sohbet bir selamla başlar 👋 Sen yayına girince ilk ne yazarsın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-04_reel1": {
+"tip": "s",
+"kanca": "Yayında hangisi\nsensin?",
+"cap": "Konuşan mı, izleyen mi? 👀 Yorumlara A ya da B yaz.",
+"c": [
+[
+"Sürekli\nkonuşan",
+"balon"
+],
+[
+"Sessizce\nizleyen",
+"kulaklik"
+]
+],
+"id": "2027-01-04_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Konuşan mı, izleyen mi? 👀 Yorumlara A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-05_reel0": {
+"tip": "m",
+"kanca": "Yayında yanlışlıkla\nön kamerayı açınca",
+"cap": "Kamera beni hazırlıksız yakaladı 😂 Sana da oldu mu?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Manzarayı göstereyim."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:12:03",
+"canli": 1,
+"izl": "33",
+"soz": "BEN NEDEN\nBURADAYIM?!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:12:09",
+"canli": 1,
+"izl": "41",
+"soz": "Güzel manzara\ndeğil mi?",
+"chat": [
+"Manzara güzelmiş 😂",
+"Kamerayı çevir"
+]
+}
+],
+"id": "2027-01-05_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kamera beni hazırlıksız yakaladı 😂 Sana da oldu mu?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-05_reel1": {
+"tip": "q",
+"kanca": "Yayın için hangi\nsaat daha iyi?",
+"cap": "En iyi saat, senin izleyicinin saatidir ⏰ Sen hangi saatte izliyorsun?",
+"c": [
+[
+"Hafta içi",
+"Akşam saatlerini\ndene",
+"ay"
+],
+[
+"Kural",
+"Hep aynı saatte\nyayın aç",
+"saat"
+],
+[
+"Kontrol",
+"İki hafta dene,\nkarşılaştır",
+"takvim"
+]
+],
+"id": "2027-01-05_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "En iyi saat, senin izleyicinin saatidir ⏰ Sen hangi saatte izliyorsun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-06_reel0": {
+"tip": "m",
+"kanca": "Kargo tam yayın\nsırasında gelince",
+"cap": "Kargo her zaman en doğru anı bulur 📦 Etiketle, o anlar.",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:22:10",
+"canli": 1,
+"izl": "28",
+"soz": "En heyecanlı yere\ngeldik…"
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:22:14",
+"canli": 1,
+"izl": "28",
+"soz": "ZİL ÇALDI!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:26:40",
+"canli": 1,
+"izl": "29",
+"soz": "Döndüm. Terlikmiş.",
+"chat": [
+"Kutuyu aç!",
+"Terlik kaç numara? 😂"
+]
+}
+],
+"id": "2027-01-06_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kargo her zaman en doğru anı bulur 📦 Etiketle, o anlar.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-06_reel1": {
+"tip": "l",
+"kanca": "İlk yayında en sık\nyapılan 2 hata",
+"cap": "İkisini de yapmayan yoktur 😅 Kaydet, ilk yayından önce bak.",
+"c": [
+[
+"Sessizce\nbeklemek",
+"Kimse yokken de\nkonuşmak"
+],
+[
+"Uzun yayın\naçmak",
+"Kısa başlayıp\nuzatmak"
+]
+],
+"id": "2027-01-06_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İkisini de yapmayan yoktur 😅 Kaydet, ilk yayından önce bak.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-07_reel0": {
+"tip": "q",
+"kanca": "Yayın odası\nnasıl hazırlanır?",
+"cap": "Büyük odaya gerek yok, düzenli bir köşe yeter 🎥 Kaydet, akşam dene.",
+"c": [
+[
+"Arka plan",
+"Sade ve\ndüzenli olsun",
+"yildiz"
+],
+[
+"Işık",
+"Yüzüne\nkarşıdan gelsin",
+"halkaisik"
+],
+[
+"Ses",
+"Kapıyı kapat,\nbildirimi sustur",
+"kulaklik"
+]
+],
+"id": "2027-01-07_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Büyük odaya gerek yok, düzenli bir köşe yeter 🎥 Kaydet, akşam dene.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-07_reel1": {
+"tip": "m",
+"kanca": "Su içerken biri\nkomik yorum yazınca",
+"cap": "Su içerken yorum okumak yasaklansın 😂 Bunu yapan arkadaşın kim?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:31:00",
+"canli": 1,
+"izl": "45",
+"soz": "Bir yudum su\niçeyim."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:31:02",
+"canli": 1,
+"izl": "45",
+"soz": "PFFFFT!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:31:20",
+"canli": 1,
+"izl": "52",
+"soz": "Ekranı siliyorum,\nbekleyin.",
+"chat": [
+"Ben yazdım pardon 😂",
+"Klavye sağlam mı?"
+]
+}
+],
+"id": "2027-01-07_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Su içerken yorum okumak yasaklansın 😂 Bunu yapan arkadaşın kim?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-08_reel0": {
+"tip": "l",
+"kanca": "Işık nasıl\nkullanılır?",
+"cap": "Aynı oda, bambaşka görüntü 💡 Bugün dene.",
+"c": [
+[
+"Pencere\narkanda",
+"Pencere\nkarşında"
+],
+[
+"Tepeden\ntek lamba",
+"Yüz hizasında\nışık"
+]
+],
+"id": "2027-01-08_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Aynı oda, bambaşka görüntü 💡 Bugün dene.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-08_reel1": {
+"tip": "s",
+"kanca": "Gece mi,\ngündüz mü?",
+"cap": "Gece kuşları buraya 🌙 A mı B mi?",
+"c": [
+[
+"Gece\nyayını",
+"ay"
+],
+[
+"Gündüz\nyayını",
+"gunes"
+]
+],
+"id": "2027-01-08_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Gece kuşları buraya 🌙 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-09_reel0": {
+"tip": "m",
+"kanca": "\"Bugün erken\nkapatacağım\" yalanı",
+"cap": "Yarım saat her evde farklı ölçülür 😂 Seninki kaç saat sürüyor?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "21:00",
+"canli": 1,
+"izl": "30",
+"soz": "Yarım saat\nduracağım."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:40",
+"canli": 1,
+"izl": "44",
+"soz": "Saat kaç oldu ki?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "01:55",
+"canli": 1,
+"izl": "51",
+"soz": "SABAH MI OLDU?",
+"chat": [
+"Yarım saat bitti mi? 😂",
+"Biz buradayız"
+]
+}
+],
+"id": "2027-01-09_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Yarım saat her evde farklı ölçülür 😂 Seninki kaç saat sürüyor?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-09_reel1": {
+"tip": "q",
+"kanca": "Yayında konu\nbitince ne yapmalı?",
+"cap": "Sessizlik herkese olur 😅 Senin kurtarıcı konun ne?",
+"c": [
+[
+"Hazırlık",
+"Yedek 3 konu\nnot al",
+"belge"
+],
+[
+"Sohbet",
+"İzleyene\nkonu seçtir",
+"balon"
+],
+[
+"Mola",
+"Bir şarkı\nmolası ver",
+"nota"
+]
+],
+"id": "2027-01-09_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sessizlik herkese olur 😅 Senin kurtarıcı konun ne?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-10_reel0": {
+"tip": "s",
+"kanca": "Yayında en çok\nneye bakarsın?",
+"cap": "Dürüst ol 😄 A ya da B yaz.",
+"c": [
+[
+"Sohbete",
+"balon"
+],
+[
+"Görüntüye",
+"kamera"
+]
+],
+"id": "2027-01-10_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Dürüst ol 😄 A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-10_reel1": {
+"tip": "l",
+"kanca": "İzleyiciyi nasıl\nkarşılarsın?",
+"cap": "Herkes fark edilmek ister 👋 Kaydet.",
+"c": [
+[
+"\"Hoş geldin\"\ndeyip susmak",
+"Adıyla selam\nve bir soru"
+],
+[
+"Sadece yeniye\nbakmak",
+"Kalanı da\nsohbete katmak"
+]
+],
+"id": "2027-01-10_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Herkes fark edilmek ister 👋 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-11_reel0": {
+"tip": "q",
+"kanca": "İyi bir yayın\nbaşlığı nasıl olur?",
+"cap": "Başlık, yayının kapısıdır 🚪 Bugünkü yayınına ne isim verirdin?",
+"c": [
+[
+"Uzunluk",
+"Kısa ve\nnet yaz",
+"belge"
+],
+[
+"İçerik",
+"Ne yapacağını\nsöyle",
+"kamera"
+],
+[
+"Merak",
+"Bir soru\nekle",
+"soru"
+]
+],
+"id": "2027-01-11_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Başlık, yayının kapısıdır 🚪 Bugünkü yayınına ne isim verirdin?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-11_reel1": {
+"tip": "m",
+"kanca": "Yayında adını\nunuttuğun izleyici",
+"cap": "Adını hatırlamadıysan \"kaptan\" de geç 😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:15:00",
+"canli": 1,
+"izl": "26",
+"soz": "Hoş geldin…\nşey…"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:15:05",
+"canli": 1,
+"izl": "26",
+"soz": "Canım… arkadaşım…",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:15:12",
+"canli": 1,
+"izl": "26",
+"soz": "KAPTAN!",
+"chat": [
+"Adım ekranda yazıyor 😂",
+"Kaptan yakıştı"
+]
+}
+],
+"id": "2027-01-11_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Adını hatırlamadıysan \"kaptan\" de geç 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-12_reel0": {
+"tip": "s",
+"kanca": "Yayında hangisi\nşart?",
+"cap": "Birini seçmek zorundasın 😄 A ya da B yaz.",
+"c": [
+[
+"İyi ses",
+"mikrofon"
+],
+[
+"İyi ışık",
+"halkaisik"
+]
+],
+"id": "2027-01-12_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Birini seçmek zorundasın 😄 A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-12_reel1": {
+"tip": "q",
+"kanca": "İnternet yayında\nneden donar?",
+"cap": "Donmanın sebebi çoğu zaman basit 📶 Kaydet, yayından önce bak.",
+"c": [
+[
+"Mesafe",
+"Modeme\nyakın otur",
+"wifi"
+],
+[
+"Yük",
+"Diğer indirmeleri\ndurdur",
+"indir"
+],
+[
+"Test",
+"Yayından önce\nkısa deneme yap",
+"tik"
+]
+],
+"id": "2027-01-12_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Donmanın sebebi çoğu zaman basit 📶 Kaydet, yayından önce bak.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-13_reel0": {
+"tip": "m",
+"kanca": "Kedi klavyeye\nbasınca",
+"cap": "Evin asıl yayıncısı belli oldu 🐱 Senin evde kim karışıyor?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:09:00",
+"canli": 1,
+"izl": "19",
+"soz": "Şimdi önemli\nbir duyuru var."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:09:04",
+"canli": 1,
+"izl": "19",
+"soz": "ASDFGHJKLŞ!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:09:20",
+"canli": 1,
+"izl": "37",
+"soz": "Duyuruyu kedi\nyaptı.",
+"chat": [
+"Kedi daha iyi anlattı 😂",
+"Yayını kediye ver"
+]
+}
+],
+"id": "2027-01-13_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Evin asıl yayıncısı belli oldu 🐱 Senin evde kim karışıyor?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-13_reel1": {
+"tip": "l",
+"kanca": "Yayın başlığı\nnasıl yazılır?",
+"cap": "Başlığın bir sebep versin ✍️ Sen hangisine tıklardın?",
+"c": [
+[
+"\"Geldim\"\nyazmak",
+"Konuyu\nyazmak"
+],
+[
+"Hepsi büyük\nharf",
+"Kısa ve\nsade"
+]
+],
+"id": "2027-01-13_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Başlığın bir sebep versin ✍️ Sen hangisine tıklardın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-14_reel0": {
+"tip": "q",
+"kanca": "Sesim yayında\nneden kötü çıkıyor?",
+"cap": "İzleyen kötü görüntüye dayanır, kötü sese dayanmaz 🎙️ Sen katılıyor musun?",
+"c": [
+[
+"Yankı",
+"Kulaklık tak",
+"kulaklik"
+],
+[
+"Mesafe",
+"Telefona\nbiraz yaklaş",
+"telefon"
+],
+[
+"Gürültü",
+"Pencereyi\nkapat",
+"mikrofon"
+]
+],
+"id": "2027-01-14_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İzleyen kötü görüntüye dayanır, kötü sese dayanmaz 🎙️ Sen katılıyor musun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-14_reel1": {
+"tip": "m",
+"kanca": "Yayında şarkı\nisteği gelince",
+"cap": "Sözleri bilmiyorsan nakarat hep \"lay lay lom\" 🎶",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:28:00",
+"canli": 1,
+"izl": "40",
+"soz": "Tabii, söylerim!"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:28:06",
+"canli": 1,
+"izl": "40",
+"soz": "Sözlerini\nbilmiyorum.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:28:20",
+"canli": 1,
+"izl": "48",
+"soz": "LAY LAY LOOOM!",
+"fx": "dans",
+"chat": [
+"Bu hangi şarkı? 😂",
+"Orijinali bozulmuş"
+]
+}
+],
+"id": "2027-01-14_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sözleri bilmiyorsan nakarat hep \"lay lay lom\" 🎶\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-15_reel0": {
+"tip": "l",
+"kanca": "Telefonu nereye\nkoymalı?",
+"cap": "Üç kitap üst üste, işte tripod 📚😄",
+"c": [
+[
+"Elde\ntutmak",
+"Sabit bir yere\nyaslamak"
+],
+[
+"Aşağıdan\nçekmek",
+"Göz hizasından\nçekmek"
+]
+],
+"id": "2027-01-15_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Üç kitap üst üste, işte tripod 📚😄\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-15_reel1": {
+"tip": "s",
+"kanca": "Hangisi daha\nzor?",
+"cap": "Açamayanlar A, kapatamayanlar B 😂",
+"c": [
+[
+"İlk yayını\naçmak",
+"kamera"
+],
+[
+"Yayını\nkapatmak",
+"saat"
+]
+],
+"id": "2027-01-15_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Açamayanlar A, kapatamayanlar B 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-16_reel0": {
+"tip": "m",
+"kanca": "Filtreyi açık\nunutunca",
+"cap": "Ciddi konuşma, 1. deneme 😂 Sen hangi filtreyi açık unuttun?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:05:00",
+"canli": 1,
+"izl": "22",
+"soz": "Bugün çok ciddi\nkonuşacağız."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:05:20",
+"canli": 1,
+"izl": "35",
+"soz": "Neden gülüyorsunuz?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:05:30",
+"canli": 1,
+"izl": "46",
+"soz": "KULAKLARIM\nVAR!",
+"fx": "shake",
+"chat": [
+"Zaten kulağın var 😂",
+"Filtre değil o"
+]
+}
+],
+"id": "2027-01-16_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Ciddi konuşma, 1. deneme 😂 Sen hangi filtreyi açık unuttun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-16_reel1": {
+"tip": "q",
+"kanca": "Utangaç biri\nyayın açabilir mi?",
+"cap": "Çoğu yayıncı ilk gün heyecanlanır 💜 Seni en çok ne çekindiriyor?",
+"c": [
+[
+"Cevap",
+"Evet",
+"tik"
+],
+[
+"Başlangıç",
+"10 dakikalık\nyayınla dene",
+"saat"
+],
+[
+"İpucu",
+"Tek kişiyle\nkonuşur gibi yap",
+"kisi"
+]
+],
+"id": "2027-01-16_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Çoğu yayıncı ilk gün heyecanlanır 💜 Seni en çok ne çekindiriyor?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-17_reel0": {
+"tip": "s",
+"kanca": "Arkadaş grubunda\nsen hangisisin?",
+"cap": "Kendin için değil, arkadaşın için cevapla 💜 A mı B mi?",
+"c": [
+[
+"Güldüren",
+"nota"
+],
+[
+"Dinleyen",
+"kalp"
+]
+],
+"id": "2027-01-17_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kendin için değil, arkadaşın için cevapla 💜 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-17_reel1": {
+"tip": "l",
+"kanca": "Kötü yorumla\nnasıl baş edilir?",
+"cap": "Enerjini hak edene ver 💜 Kaydet.",
+"c": [
+[
+"Tartışmaya\ngirmek",
+"Engelleyip\ndevam etmek"
+],
+[
+"Moralini\nbozmak",
+"Güzel yorumu\nokumak"
+]
+],
+"id": "2027-01-17_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Enerjini hak edene ver 💜 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-18_reel0": {
+"tip": "q",
+"kanca": "Kötü yorum\ngelince ne yapmalı?",
+"cap": "Yayının huzuru senin elinde 🛡️ Sen olsan ne yapardın?",
+"c": [
+[
+"Önce",
+"Hemen\ncevap verme",
+"saat"
+],
+[
+"Sonra",
+"Engelle\nve bildir",
+"kalkan"
+],
+[
+"En önemlisi",
+"Güzel yorumlara\nodaklan",
+"kalp"
+]
+],
+"id": "2027-01-18_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Yayının huzuru senin elinde 🛡️ Sen olsan ne yapardın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-18_reel1": {
+"tip": "m",
+"kanca": "Telefonu yüzde 5\nşarjla yayın açan ben",
+"cap": "Cesaretin başka bir türü 🔋 Şu an şarjın kaç?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:00:10",
+"canli": 1,
+"izl": "14",
+"soz": "Yeter ya, bu kadar."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:04:00",
+"canli": 1,
+"izl": "27",
+"soz": "Hızlı konuşalım.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:04:30",
+"canli": 1,
+"izl": "33",
+"soz": "KABLO NEREDE?!",
+"fx": "shake",
+"chat": [
+"Yüzde 1 kaldı 😂",
+"Koş koş"
+]
+}
+],
+"id": "2027-01-18_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Cesaretin başka bir türü 🔋 Şu an şarjın kaç?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-19_reel0": {
+"tip": "s",
+"kanca": "Hafta sonu planın\nhangisi?",
+"cap": "Cumartesi akşamı neredesin? A ya da B yaz.",
+"c": [
+[
+"Evde\nyayın keyfi",
+"telefon"
+],
+[
+"Dışarıda\ngezmek",
+"gunes"
+]
+],
+"id": "2027-01-19_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Cumartesi akşamı neredesin? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-19_reel1": {
+"tip": "q",
+"kanca": "Profil fotoğrafı\nnasıl olmalı?",
+"cap": "İlk izlenim küçücük bir dairede başlıyor 🖼️ Kaydet, bugün yenile.",
+"c": [
+[
+"Işık",
+"Yüzün\nnet görünsün",
+"gunes"
+],
+[
+"Kadraj",
+"Yakın çekim\nkullan",
+"kamera"
+],
+[
+"Arka plan",
+"Sade bir\nzemin seç",
+"yildiz"
+]
+],
+"id": "2027-01-19_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İlk izlenim küçücük bir dairede başlıyor 🖼️ Kaydet, bugün yenile.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-20_reel0": {
+"tip": "m",
+"kanca": "Yayında esneme\ntutunca",
+"cap": "Bunu okurken esnediysen etiketle 😴",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "23:10",
+"canli": 1,
+"izl": "31",
+"soz": "Hiç uykum yok."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "23:11",
+"canli": 1,
+"izl": "31",
+"soz": "Hiç… yok…",
+"fx": "zoom"
+},
+{
+"p": "s",
+"d": 3.2,
+"saat": "23:15",
+"canli": 1,
+"izl": "40",
+"fx": "zzz",
+"chat": [
+"Esnemesi bulaştı 😴",
+"İyi geceler panda"
+]
+}
+],
+"id": "2027-01-20_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bunu okurken esnediysen etiketle 😴\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-20_reel1": {
+"tip": "l",
+"kanca": "Yayın saatini\nnasıl seçersin?",
+"cap": "İzleyen seni nerede bulacağını bilsin ⏰",
+"c": [
+[
+"Her gün\nfarklı saat",
+"Hep aynı\nsaat"
+],
+[
+"Haber\nvermemek",
+"Önceden\nduyurmak"
+]
+],
+"id": "2027-01-20_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İzleyen seni nerede bulacağını bilsin ⏰\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-21_reel0": {
+"tip": "q",
+"kanca": "Kendini kısaca\nnasıl tanıtırsın?",
+"cap": "Üç cümle yeter ✨ Yorumlara kendini tek cümleyle tanıt!",
+"c": [
+[
+"1. cümle",
+"Adın ve\nşehrin",
+"kisi"
+],
+[
+"2. cümle",
+"Ne konuşmayı\nseviyorsun",
+"balon"
+],
+[
+"3. cümle",
+"Ne zaman\nyayındasın",
+"takvim"
+]
+],
+"id": "2027-01-21_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Üç cümle yeter ✨ Yorumlara kendini tek cümleyle tanıt!\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-21_reel1": {
+"tip": "m",
+"kanca": "Komşu tadilata\nbaşlayınca",
+"cap": "Her binada bir gece ustası vardır 🔨 Etiketle.",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:17:00",
+"canli": 1,
+"izl": "25",
+"soz": "Ne kadar sessiz\nbir akşam."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:17:03",
+"canli": 1,
+"izl": "25",
+"soz": "DRRRRRRR!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:17:30",
+"canli": 1,
+"izl": "30",
+"soz": "Konuğumuz:\nüst komşu.",
+"chat": [
+"Komşu da katılsın 😂",
+"Matkap solosu"
+]
+}
+],
+"id": "2027-01-21_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Her binada bir gece ustası vardır 🔨 Etiketle.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-22_reel0": {
+"tip": "l",
+"kanca": "Arka plan\nnasıl olmalı?",
+"cap": "Hem şık hem güvenli 🛡️ Arka planında ne var?",
+"c": [
+[
+"Dağınık\noda",
+"Sade bir\nköşe"
+],
+[
+"Belgeler\nortada",
+"Kişisel eşya\nkapalı"
+]
+],
+"id": "2027-01-22_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Hem şık hem güvenli 🛡️ Arka planında ne var?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-22_reel1": {
+"tip": "s",
+"kanca": "Yayında müzik\nnasıl olsun?",
+"cap": "Fon müziğini sen seç 🎵 A mı B mi?",
+"c": [
+[
+"Sakin",
+"fincan"
+],
+[
+"Hareketli",
+"nota"
+]
+],
+"id": "2027-01-22_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Fon müziğini sen seç 🎵 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-23_reel0": {
+"tip": "m",
+"kanca": "Aynaya bakıp\nprova yapan ben",
+"cap": "Aynada profesyonel, yayında \"şey\" 😂 Sen de prova yapar mısın?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Merhaba, harika\ngörünüyorum."
+},
+{
+"p": "n",
+"d": 2.5,
+"soz": "Çok akıcıyım!",
+"fx": "dans"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:00:01",
+"canli": 1,
+"izl": "9",
+"soz": "Şey… merhaba…\nben… ben.",
+"chat": [
+"Prova yapmışsın belli 😂",
+"Nefes al"
+]
+}
+],
+"id": "2027-01-23_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Aynada profesyonel, yayında \"şey\" 😂 Sen de prova yapar mısın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-23_reel1": {
+"tip": "q",
+"kanca": "Yayın öncesi\n5 dakikada ne yapılır?",
+"cap": "5 dakikalık hazırlık, rahat bir yayın demek ✅ Kaydet.",
+"c": [
+[
+"Pil",
+"Telefonu\nşarja tak",
+"pil"
+],
+[
+"Su",
+"Bir bardak su\nhazırla",
+"fincan"
+],
+[
+"Ekran",
+"Bildirimleri\nkapat",
+"telefon"
+]
+],
+"id": "2027-01-23_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "5 dakikalık hazırlık, rahat bir yayın demek ✅ Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-24_reel0": {
+"tip": "s",
+"kanca": "Mesaja nasıl\ncevap verirsin?",
+"cap": "B diyenler, cevabı bu hafta bekliyoruz 😂",
+"c": [
+[
+"Hemen",
+"telefon"
+],
+[
+"Üç gün\nsonra",
+"takvim"
+]
+],
+"id": "2027-01-24_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "B diyenler, cevabı bu hafta bekliyoruz 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-24_reel1": {
+"tip": "l",
+"kanca": "Sohbet durunca\nne yapmalı?",
+"cap": "Sessizlik bitiş değil, fırsat 🎲",
+"c": [
+[
+"\"Kimse yok mu?\"\ndemek",
+"Bir anını\nanlatmak"
+],
+[
+"Yayını\nkapatmak",
+"Oyun ya da\nanket açmak"
+]
+],
+"id": "2027-01-24_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sessizlik bitiş değil, fırsat 🎲\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-25_reel0": {
+"tip": "q",
+"kanca": "Düzenli yayıncı\nnasıl olunur?",
+"cap": "Düzen, uzun yayından daha değerli 📅 Senin 3 günün hangileri?",
+"c": [
+[
+"Plan",
+"Haftada 3 gün\nseç",
+"takvim"
+],
+[
+"Söz",
+"Saatini\nherkese duyur",
+"saat"
+],
+[
+"Esneklik",
+"Kaçırdığın günü\ndert etme",
+"kalp"
+]
+],
+"id": "2027-01-25_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Düzen, uzun yayından daha değerli 📅 Senin 3 günün hangileri?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-25_reel1": {
+"tip": "m",
+"kanca": "Yayında telefonum\nçalınca",
+"cap": "\"Yedim anne\" cümlesi evrenseldir 📞 Sen günde kaç kez diyorsun?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:13:00",
+"canli": 1,
+"izl": "29",
+"soz": "En güzel yerinde\nkaldık…"
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:13:04",
+"canli": 1,
+"izl": "29",
+"soz": "ARAYAN: ANNEM",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:13:10",
+"canli": 1,
+"izl": "36",
+"soz": "Efendim anne.\nYedim anne.",
+"chat": [
+"Selam söyle 😂",
+"Ne yedin?"
+]
+}
+],
+"id": "2027-01-25_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "\"Yedim anne\" cümlesi evrenseldir 📞 Sen günde kaç kez diyorsun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-26_reel0": {
+"tip": "s",
+"kanca": "Hangi yayını\nizlersin?",
+"cap": "Bu akşam hangisi iyi gider? A ya da B yaz.",
+"c": [
+[
+"Sohbet",
+"balon"
+],
+[
+"Müzik",
+"nota"
+]
+],
+"id": "2027-01-26_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bu akşam hangisi iyi gider? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-26_reel1": {
+"tip": "q",
+"kanca": "Yayını nasıl\ngüzel bitirirsin?",
+"cap": "Son 1 dakika akılda kalır 👋 Senin veda cümlen ne olurdu?",
+"c": [
+[
+"Teşekkür",
+"Kalanları\nadıyla an",
+"kalp"
+],
+[
+"Haber",
+"Sonraki yayını\nsöyle",
+"takvim"
+],
+[
+"Kapanış",
+"Aynı cümleyle\nveda et",
+"balon"
+]
+],
+"id": "2027-01-26_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Son 1 dakika akılda kalır 👋 Senin veda cümlen ne olurdu?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-27_reel0": {
+"tip": "m",
+"kanca": "Hava atarken\nbağlantı kopunca",
+"cap": "İnternet her şeyi duyuyor 📶😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:20:00",
+"canli": 1,
+"izl": "38",
+"soz": "Benim internetim\nhiç kopmaz."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:20:03",
+"canli": 1,
+"izl": "38",
+"fx": "donma",
+"yukle": 1
+},
+{
+"p": "n",
+"d": 3.2,
+"saat": "00:21:10",
+"canli": 1,
+"izl": "41",
+"soz": "Kopmadı, ben\ndurdum.",
+"chat": [
+"Tabii tabii 😂",
+"İnternet duydu seni"
+]
+}
+],
+"id": "2027-01-27_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İnternet her şeyi duyuyor 📶😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-27_reel1": {
+"tip": "l",
+"kanca": "Ses nasıl\nnet olur?",
+"cap": "Perde, en ucuz ses yalıtımıdır 😄 Kaydet.",
+"c": [
+[
+"Uzaktan\nbağırmak",
+"Yakından normal\nkonuşmak"
+],
+[
+"Yankılı\nboş oda",
+"Halı ve perde\nolan oda"
+]
+],
+"id": "2027-01-27_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Perde, en ucuz ses yalıtımıdır 😄 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-28_reel0": {
+"tip": "q",
+"kanca": "İzleyiciler neden\ngeri döner?",
+"cap": "İnsanlar yayına değil, kendini iyi hissettiren kişiye döner 💜",
+"c": [
+[
+"Samimiyet",
+"Onları\nhatırlarsan",
+"kalp"
+],
+[
+"Düzen",
+"Aynı saatte\nbulurlarsa",
+"saat"
+],
+[
+"Eğlence",
+"Sohbete\nkatılırlarsa",
+"balon"
+]
+],
+"id": "2027-01-28_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İnsanlar yayına değil, kendini iyi hissettiren kişiye döner 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-28_reel1": {
+"tip": "m",
+"kanca": "Yayında yemek\nyiyen birini görünce",
+"cap": "Diyet, yayında tost görene kadar 🥪 Şu an canın ne çekiyor?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:35:00",
+"canli": 1,
+"izl": "42",
+"soz": "Aç değilim ki ben."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:35:10",
+"canli": 1,
+"izl": "42",
+"soz": "O tost mu?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:35:20",
+"canli": 1,
+"izl": "49",
+"soz": "BİR ISIRIK VER!",
+"chat": [
+"Ekrandan uzatayım 😂",
+"Panda bambu yer"
+]
+}
+],
+"id": "2027-01-28_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Diyet, yayında tost görene kadar 🥪 Şu an canın ne çekiyor?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-29_reel0": {
+"tip": "l",
+"kanca": "Yayına nasıl\nara verilir?",
+"cap": "Mola da işin parçası ☕ En son ne zaman dinlendin?",
+"c": [
+[
+"Birden\nkaybolmak",
+"Süreyi söyleyip\nara vermek"
+],
+[
+"Her gün\nzorlamak",
+"Dinlenmeye\ngün ayırmak"
+]
+],
+"id": "2027-01-29_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Mola da işin parçası ☕ En son ne zaman dinlendin?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-29_reel1": {
+"tip": "s",
+"kanca": "Yayına nasıl\nhazırlanırsın?",
+"cap": "Plancılar ve doğaçlamacılar, buraya 📝 A mı B mi?",
+"c": [
+[
+"Liste yapıp",
+"belge"
+],
+[
+"O an ne\ngelirse",
+"yildiz"
+]
+],
+"id": "2027-01-29_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Plancılar ve doğaçlamacılar, buraya 📝 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-30_reel0": {
+"tip": "m",
+"kanca": "İzleyici sayısı\nartınca ben",
+"cap": "Kim bakmıyorsa yalan söylüyor 👀",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:10:00",
+"canli": 1,
+"izl": "12",
+"soz": "Sayıya bakmıyorum."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:10:04",
+"canli": 1,
+"izl": "13",
+"soz": "Hiç bakmıyorum.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:10:08",
+"canli": 1,
+"izl": "14",
+"soz": "14 OLDUK!",
+"fx": "konfeti",
+"chat": [
+"Hani bakmıyordun 😂",
+"Ben de geldim"
+]
+}
+],
+"id": "2027-01-30_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kim bakmıyorsa yalan söylüyor 👀\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-30_reel1": {
+"tip": "q",
+"kanca": "Telefon yayında\nısınırsa ne yapmalı?",
+"cap": "Telefonun da molaya ihtiyacı var 🔥 Kaydet, lazım olur.",
+"c": [
+[
+"Kılıf",
+"Kılıfı çıkar",
+"telefon"
+],
+[
+"Uygulama",
+"Arka planı\nkapat",
+"carpi"
+],
+[
+"Işık",
+"Güneşten\nuzak tut",
+"gunes"
+]
+],
+"id": "2027-01-30_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Telefonun da molaya ihtiyacı var 🔥 Kaydet, lazım olur.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-31_reel0": {
+"tip": "s",
+"kanca": "Soğuk günde\nhangisi?",
+"cap": "İkisi birden diyenleri de görüyoruz ☕😄",
+"c": [
+[
+"Battaniye\nve yayın",
+"telefon"
+],
+[
+"Sıcak\nkahve",
+"fincan"
+]
+],
+"id": "2027-01-31_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İkisi birden diyenleri de görüyoruz ☕😄\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-01-31_reel1": {
+"tip": "l",
+"kanca": "Konuşurken\nnereye bakmalı?",
+"cap": "Kameraya bakmak, göz göze gelmektir 👀",
+"c": [
+[
+"Kendi\ngörüntüne",
+"Kameraya"
+],
+[
+"Sürekli\nyorumlara",
+"Sırayla ikisine"
+]
+],
+"id": "2027-01-31_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Kameraya bakmak, göz göze gelmektir 👀\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-01_reel0": {
+"tip": "q",
+"kanca": "Kişisel bilgilerimi\nnasıl korurum?",
+"cap": "Önce güvenlik 🛡️ Bunu yeni başlayan bir arkadaşına gönder.",
+"c": [
+[
+"Adres",
+"Yayında\nasla söyleme",
+"kalkan"
+],
+[
+"Arka plan",
+"Belge ve posta\ngörünmesin",
+"belge"
+],
+[
+"Şüphe",
+"Rahatsız edeni\nbildir",
+"carpi"
+]
+],
+"id": "2027-02-01_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Önce güvenlik 🛡️ Bunu yeni başlayan bir arkadaşına gönder.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-01_reel1": {
+"tip": "m",
+"kanca": "Şaka yapıp kimse\ngülmeyince",
+"cap": "O sessizliği duyan var mı? 🦗 En kötü şakanı yorumlara yaz.",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:24:00",
+"canli": 1,
+"izl": "30",
+"soz": "…ve balık da\nkavağa çıkmış!"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:24:08",
+"canli": 1,
+"izl": "30",
+"soz": "…",
+"fx": "zoom"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:24:20",
+"canli": 1,
+"izl": "29",
+"soz": "Anlatayım mı\ntekrar?",
+"chat": [
+"Yok, anladık 😅",
+"Biri çıktı"
+]
+}
+],
+"id": "2027-02-01_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "O sessizliği duyan var mı? 🦗 En kötü şakanı yorumlara yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-02_reel0": {
+"tip": "s",
+"kanca": "Hangi özelliğin\ndaha güçlü?",
+"cap": "Kendini öv, bugün serbest ✨ A mı B mi?",
+"c": [
+[
+"Komik\nolmam",
+"yildiz"
+],
+[
+"İyi\nanlatmam",
+"mikrofon"
+]
+],
+"id": "2027-02-02_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kendini öv, bugün serbest ✨ A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-02_reel1": {
+"tip": "q",
+"kanca": "Yayında müzik\nnasıl kullanılır?",
+"cap": "Müzik arkada kalmalı, sen önde 🎵 Yayında hangi tür müzik iyi gider?",
+"c": [
+[
+"Ses",
+"Sesinden\nkısık olsun",
+"nota"
+],
+[
+"Tür",
+"Sakin parça\nseç",
+"kulaklik"
+],
+[
+"Dikkat",
+"İzinli müzik\nkullan",
+"kalkan"
+]
+],
+"id": "2027-02-02_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Müzik arkada kalmalı, sen önde 🎵 Yayında hangi tür müzik iyi gider?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-03_reel0": {
+"tip": "m",
+"kanca": "Yayında yeni\nsaç denemesi",
+"cap": "Makas ve özgüven tehlikeli ikili ✂️😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Kendim keserim."
+},
+{
+"p": "o",
+"d": 2.5,
+"soz": "BİRAZ KISA\nOLDU.",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:00:30",
+"canli": 1,
+"izl": "34",
+"soz": "Moda böyle.",
+"chat": [
+"Hangi moda? 😂",
+"Kulaklık kapatır"
+]
+}
+],
+"id": "2027-02-03_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Makas ve özgüven tehlikeli ikili ✂️😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-03_reel1": {
+"tip": "l",
+"kanca": "Tanıtım yazısı\nnasıl olmalı?",
+"cap": "Profiline 3 saniye bakılıyor ⏱️ Seninki ne anlatıyor?",
+"c": [
+[
+"Uzun\nparagraf",
+"İki kısa\ncümle"
+],
+[
+"\"Takip et\"\nyazmak",
+"Ne sunduğunu\nyazmak"
+]
+],
+"id": "2027-02-03_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Profiline 3 saniye bakılıyor ⏱️ Seninki ne anlatıyor?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-04_reel0": {
+"tip": "q",
+"kanca": "İlk ay hedefi\nne olmalı?",
+"cap": "Küçük adım, uzun yol 🌱 İlk ay hedefini yorumlara yaz.",
+"c": [
+[
+"1. hafta",
+"Kameraya\nalış",
+"kamera"
+],
+[
+"2. hafta",
+"Saatini\noturt",
+"saat"
+],
+[
+"Sonrası",
+"Sohbeti\nbüyüt",
+"balon"
+]
+],
+"id": "2027-02-04_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Küçük adım, uzun yol 🌱 İlk ay hedefini yorumlara yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-04_reel1": {
+"tip": "m",
+"kanca": "Diziden sonra\nyayın açan ben",
+"cap": "\"Bir bölüm\" diye bir şey yoktur 📺 Şu an ne izliyorsun?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "20:00",
+"soz": "Bir bölüm izleyip\naçarım."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "22:30",
+"soz": "Son bölüm, söz.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "02:10",
+"canli": 1,
+"izl": "7",
+"soz": "SEZON BİTTİ!",
+"chat": [
+"Yayın mıydı bu? 😂",
+"Spoiler verme!"
+]
+}
+],
+"id": "2027-02-04_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "\"Bir bölüm\" diye bir şey yoktur 📺 Şu an ne izliyorsun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-05_reel0": {
+"tip": "l",
+"kanca": "Heyecan nasıl\nazalır?",
+"cap": "Heyecan geçmez, alışılır 💜 Kaydet.",
+"c": [
+[
+"Ezberden\nkonuşmak",
+"Not kartı\nkullanmak"
+],
+[
+"Mükemmeli\nbeklemek",
+"Kısa deneme\nyapmak"
+]
+],
+"id": "2027-02-05_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Heyecan geçmez, alışılır 💜 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-05_reel1": {
+"tip": "s",
+"kanca": "Fotoğraf mı,\nvideo mu?",
+"cap": "Galerinde hangisi daha çok? A ya da B yaz.",
+"c": [
+[
+"Fotoğraf",
+"kisi"
+],
+[
+"Video",
+"kamera"
+]
+],
+"id": "2027-02-05_reel1",
+"tema": "gece",
+"fon": "lila",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Galerinde hangisi daha çok? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-06_reel0": {
+"tip": "m",
+"kanca": "Pazartesi yayını ve\ncuma yayını",
+"cap": "İki farklı insan, tek beden 😂 Sen hangi gündesin?",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "20:00",
+"canli": 1,
+"izl": "18",
+"soz": "Pazartesi…\nmerhaba…"
+},
+{
+"p": "s",
+"d": 2.5,
+"saat": "20:05",
+"canli": 1,
+"izl": "18",
+"fx": "zzz"
+},
+{
+"p": "n",
+"d": 3.2,
+"saat": "20:00",
+"canli": 1,
+"izl": "60",
+"soz": "CUMAAAA!",
+"fx": "konfeti",
+"chat": [
+"Aynı panda mı bu? 😂",
+"Cuma enerjisi"
+]
+}
+],
+"id": "2027-02-06_reel0",
+"tema": "gece",
+"fon": "sicak",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İki farklı insan, tek beden 😂 Sen hangi gündesin?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-06_reel1": {
+"tip": "q",
+"kanca": "Yayın sonrası\nne yapmalı?",
+"cap": "Yayın bitince gelişme başlar 📝 Sen kendi videonu izleyebiliyor musun?",
+"c": [
+[
+"İzle",
+"İlk 5 dakikanı\ntekrar izle",
+"kamera"
+],
+[
+"Not al",
+"Güldüren anı\nyaz",
+"belge"
+],
+[
+"Planla",
+"Yarının konusunu\nseç",
+"takvim"
+]
+],
+"id": "2027-02-06_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Yayın bitince gelişme başlar 📝 Sen kendi videonu izleyebiliyor musun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-07_reel0": {
+"tip": "s",
+"kanca": "Tatilde bile\nhangisi olur?",
+"cap": "Dürüst cevap istiyoruz 😄 A mı B mi?",
+"c": [
+[
+"Yayın\naçarım",
+"kamera"
+],
+[
+"Telefonu\nkapatırım",
+"pil"
+]
+],
+"id": "2027-02-07_reel0",
+"tema": "gece",
+"fon": "lila",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Dürüst cevap istiyoruz 😄 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-07_reel1": {
+"tip": "l",
+"kanca": "Yayından önce\nneye bakmalı?",
+"cap": "İki kontrol, sakin bir yayın ✅",
+"c": [
+[
+"Şarj\nyüzde 10",
+"Telefon\nşarjda"
+],
+[
+"Bildirimler\naçık",
+"Rahatsız etme\nmodu"
+]
+],
+"id": "2027-02-07_reel1",
+"tema": "gece",
+"fon": "sicak",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İki kontrol, sakin bir yayın ✅\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-08_reel0": {
+"tip": "q",
+"kanca": "Ramazan’da yayın\nsaati nasıl seçilir?",
+"cap": "Hayırlı Ramazanlar 🌙 Sen bu ay hangi saatte izliyorsun?",
+"c": [
+[
+"İftardan sonra",
+"Sakin sohbet\niyi gider",
+"fincan"
+],
+[
+"Gece",
+"Sahura kadar\nuyanıklar çok",
+"ay"
+],
+[
+"Kural",
+"Saatini\nönceden duyur",
+"takvim"
+]
+],
+"id": "2027-02-08_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Hayırlı Ramazanlar 🌙 Sen bu ay hangi saatte izliyorsun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-08_reel1": {
+"tip": "m",
+"kanca": "İftara 5 dakika\nkala ben",
+"cap": "Son 5 dakika ayrı bir zaman dilimi 🌙 Bugün iftarda ne var?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Hiç acıkmadım."
+},
+{
+"p": "f",
+"d": 2.5,
+"soz": "Saat neden\ndurdu?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"soz": "TOP MU PATLADI?",
+"fx": "shake"
+}
+],
+"id": "2027-02-08_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Son 5 dakika ayrı bir zaman dilimi 🌙 Bugün iftarda ne var?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-09_reel0": {
+"tip": "s",
+"kanca": "İftardan sonra\nhangisi?",
+"cap": "İkisi de diyenleri görüyoruz 😄 A mı B mi?",
+"c": [
+[
+"Çay",
+"fincan"
+],
+[
+"Tatlı",
+"hediye"
+]
+],
+"id": "2027-02-09_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İkisi de diyenleri görüyoruz 😄 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-09_reel1": {
+"tip": "q",
+"kanca": "Kısa yayın\nişe yarar mı?",
+"cap": "Az ama düzenli 🌱 Kaydet, bu akşam dene.",
+"c": [
+[
+"Cevap",
+"Evet",
+"tik"
+],
+[
+"Süre",
+"20 dakika\nyeter",
+"saat"
+],
+[
+"Şart",
+"Düzenli\nolsun",
+"takvim"
+]
+],
+"id": "2027-02-09_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Az ama düzenli 🌱 Kaydet, bu akşam dene.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-10_reel0": {
+"tip": "m",
+"kanca": "Sahura kalkan\nben",
+"cap": "Alarm 5, ben 0 ⏰😂 Sen kaç alarm kuruyorsun?",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "04:30",
+"soz": "Kalktım…\nkalktım…"
+},
+{
+"p": "s",
+"d": 2.5,
+"saat": "04:31",
+"fx": "zzz"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "05:40",
+"soz": "KAÇ OLMUŞ?!",
+"fx": "shake"
+}
+],
+"id": "2027-02-10_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Alarm 5, ben 0 ⏰😂 Sen kaç alarm kuruyorsun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-10_reel1": {
+"tip": "l",
+"kanca": "Ramazan’da yayın\nnasıl planlanır?",
+"cap": "Hayırlı Ramazanlar 🌙 Kaydet, planını yap.",
+"c": [
+[
+"İftar saatinde\nyayın açmak",
+"İftardan sonra\naçmak"
+],
+[
+"Saati\ndeğiştirip durmak",
+"Ay boyunca\naynı saat"
+]
+],
+"id": "2027-02-10_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Hayırlı Ramazanlar 🌙 Kaydet, planını yap.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-11_reel0": {
+"tip": "q",
+"kanca": "Yayında hikâye\nnasıl anlatılır?",
+"cap": "İyi hikâye soruyla biter 📖 Senin en komik anın ne?",
+"c": [
+[
+"Başla",
+"En ilginç\nyerinden gir",
+"yildiz"
+],
+[
+"Uzatma",
+"Tek olay\nanlat",
+"belge"
+],
+[
+"Bitir",
+"Sen olsan?\ndiye sor",
+"soru"
+]
+],
+"id": "2027-02-11_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İyi hikâye soruyla biter 📖 Senin en komik anın ne?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-11_reel1": {
+"tip": "m",
+"kanca": "İftardan sonra\nyayın açınca",
+"cap": "İftar sonrası enerji: yüzde 2 😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "20:40",
+"canli": 1,
+"izl": "34",
+"soz": "Hazırım, başlayalım!"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "20:45",
+"canli": 1,
+"izl": "34",
+"soz": "Çok yemişim…",
+"fx": "zoom"
+},
+{
+"p": "s",
+"d": 3.2,
+"saat": "20:50",
+"canli": 1,
+"izl": "41",
+"fx": "zzz",
+"chat": [
+"Tatlıyı da yedi 😂",
+"Çay koyun şuna"
+]
+}
+],
+"id": "2027-02-11_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İftar sonrası enerji: yüzde 2 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-12_reel0": {
+"tip": "l",
+"kanca": "Teşekkür nasıl\nedilir?",
+"cap": "Teşekkür, sohbetin en güzel yeri 💜",
+"c": [
+[
+"\"Sağ ol\"\ndeyip geçmek",
+"Adını söyleyip\nteşekkür etmek"
+],
+[
+"Sadece\nbirine",
+"Herkesi\nanmak"
+]
+],
+"id": "2027-02-12_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Teşekkür, sohbetin en güzel yeri 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-12_reel1": {
+"tip": "s",
+"kanca": "Sahura nasıl\nkalkarsın?",
+"cap": "Dürüst ol 😂 A ya da B yaz.",
+"c": [
+[
+"İlk\nalarmda",
+"saat"
+],
+[
+"Beşinci\nalarmda",
+"pil"
+]
+],
+"id": "2027-02-12_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Dürüst ol 😂 A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-13_reel0": {
+"tip": "m",
+"kanca": "Yayında pide\nkokusu alınca",
+"cap": "Pide kuyruğunda arkadaş edinen var mı? 🥖",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:14:00",
+"canli": 1,
+"izl": "27",
+"soz": "Konumuz bugün\nkişisel gelişim."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:14:06",
+"canli": 1,
+"izl": "27",
+"soz": "PİDE Mİ O?",
+"fx": "zoom"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:14:20",
+"canli": 1,
+"izl": "33",
+"soz": "Kişisel gelişim\nbitti.",
+"chat": [
+"Pide 1, gelişim 0 😂",
+"Kuyruk uzun mu?"
+]
+}
+],
+"id": "2027-02-13_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Pide kuyruğunda arkadaş edinen var mı? 🥖\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-13_reel1": {
+"tip": "q",
+"kanca": "İzleyen isimleri\nnasıl aklında kalır?",
+"cap": "İsmini duymak herkesi gülümsetir 💜",
+"c": [
+[
+"Not",
+"Küçük bir\nliste tut",
+"belge"
+],
+[
+"Tekrar",
+"Adını iki kez\nsöyle",
+"kisi"
+],
+[
+"Bağ",
+"Bir ayrıntı\nhatırla",
+"kalp"
+]
+],
+"id": "2027-02-13_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İsmini duymak herkesi gülümsetir 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-14_reel0": {
+"tip": "s",
+"kanca": "Sevgini nasıl\ngösterirsin?",
+"cap": "14 Şubat’ta cevapla, sevdiğini etiketle 💜 A mı B mi?",
+"c": [
+[
+"Söyleyerek",
+"balon"
+],
+[
+"Yaparak",
+"kalp"
+]
+],
+"id": "2027-02-14_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "14 Şubat’ta cevapla, sevdiğini etiketle 💜 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-14_reel1": {
+"tip": "l",
+"kanca": "Sevgini yayında\nnasıl gösterirsin?",
+"cap": "Bugün birine güzel bir şey söyle 💜",
+"c": [
+[
+"Aynı cümleyi\ntekrarlamak",
+"İçinden geleni\nsöylemek"
+],
+[
+"Yorumları\nkaçırmak",
+"Yorumlara\ncevap vermek"
+]
+],
+"id": "2027-02-14_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Bugün birine güzel bir şey söyle 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-15_reel0": {
+"tip": "q",
+"kanca": "Yayında oyun\nnasıl oynanır?",
+"cap": "Üç oyun, sıfır hazırlık 🎲 Hangisini oynardın?",
+"c": [
+[
+"Kolay",
+"Kelime\ntüretme",
+"balon"
+],
+[
+"Hızlı",
+"Bu mu,\no mu?",
+"soru"
+],
+[
+"Eğlenceli",
+"Şarkıyı\ntamamla",
+"nota"
+]
+],
+"id": "2027-02-15_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Üç oyun, sıfır hazırlık 🎲 Hangisini oynardın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-15_reel1": {
+"tip": "m",
+"kanca": "Yayında dans\nisteği gelince",
+"cap": "İlk şarkıya kadar ciddiydi 🕺",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:26:00",
+"canli": 1,
+"izl": "36",
+"soz": "Ben dans etmem."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:26:05",
+"canli": 1,
+"izl": "36",
+"soz": "Asla.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:26:12",
+"canli": 1,
+"izl": "47",
+"soz": "DURDURAMIYORUM!",
+"fx": "dans",
+"chat": [
+"Hani etmezdin 😂",
+"Panda sahnede"
+]
+}
+],
+"id": "2027-02-15_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İlk şarkıya kadar ciddiydi 🕺\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-16_reel0": {
+"tip": "s",
+"kanca": "Yayında hangisi\nseni güldürür?",
+"cap": "A mı B mi? En kötü şakanı da yaz 😂",
+"c": [
+[
+"Beklenmedik\nses",
+"mikrofon"
+],
+[
+"Kötü\nşaka",
+"yildiz"
+]
+],
+"id": "2027-02-16_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "A mı B mi? En kötü şakanı da yaz 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-16_reel1": {
+"tip": "q",
+"kanca": "Işık yoksa\nne yapabilirim?",
+"cap": "Evdeki eşyayla iyi görüntü 💡 Kaydet.",
+"c": [
+[
+"Masa lambası",
+"Duvara\nçevir",
+"halkaisik"
+],
+[
+"Ekran",
+"Parlaklığı\naç",
+"telefon"
+],
+[
+"Gündüz",
+"Pencere\nkenarına geç",
+"gunes"
+]
+],
+"id": "2027-02-16_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Evdeki eşyayla iyi görüntü 💡 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-17_reel0": {
+"tip": "m",
+"kanca": "Ekran görüntüsü\ntam o anda alınınca",
+"cap": "O kare hep en kötü anda alınır 📸 Etiketle.",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:16:00",
+"canli": 1,
+"izl": "31",
+"soz": "Şu an çok\nhavalıyım."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:16:02",
+"canli": 1,
+"izl": "31",
+"soz": "HAPŞUUU!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:16:10",
+"canli": 1,
+"izl": "39",
+"soz": "Onu sil lütfen.",
+"chat": [
+"Profil fotom oldu 😂",
+"Hepimizde var"
+]
+}
+],
+"id": "2027-02-17_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "O kare hep en kötü anda alınır 📸 Etiketle.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-17_reel1": {
+"tip": "l",
+"kanca": "Soru nasıl\nsorulur?",
+"cap": "İyi soru, sohbeti kendi taşır 💬 Kaydet.",
+"c": [
+[
+"\"Nasılsınız?\"\ndeyip geçmek",
+"\"Bugün ne\ngüldürdü?\""
+],
+[
+"Evet hayırlık\nsoru",
+"Anlattıran\nsoru"
+]
+],
+"id": "2027-02-17_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İyi soru, sohbeti kendi taşır 💬 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-18_reel0": {
+"tip": "q",
+"kanca": "Her gün yayın\nşart mı?",
+"cap": "Dinlenen yayıncı daha iyi yayıncı 😌",
+"c": [
+[
+"Cevap",
+"Hayır",
+"carpi"
+],
+[
+"Yeterli",
+"Haftada birkaç\ngün",
+"takvim"
+],
+[
+"Önemli",
+"Sözünde\ndurmak",
+"kalp"
+]
+],
+"id": "2027-02-18_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Dinlenen yayıncı daha iyi yayıncı 😌\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-18_reel1": {
+"tip": "m",
+"kanca": "Hızlı konuşup\nnefessiz kalınca",
+"cap": "1,5 hızda doğanlar buraya 😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:08:00",
+"canli": 1,
+"izl": "24",
+"soz": "Önceşunusöyleyeyim\nsonrabunu…"
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:08:06",
+"canli": 1,
+"izl": "24",
+"soz": "HAAAH!",
+"fx": "zoom"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:08:15",
+"canli": 1,
+"izl": "28",
+"soz": "Neredeydik?",
+"chat": [
+"Biz de bilmiyoruz 😂",
+"Altyazı lazım"
+]
+}
+],
+"id": "2027-02-18_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "1,5 hızda doğanlar buraya 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-19_reel0": {
+"tip": "l",
+"kanca": "Yayın süresi\nnasıl ayarlanır?",
+"cap": "Güzel yerde bitir, yarın yine gelsinler ⏱️",
+"c": [
+[
+"Yorulana kadar\nuzatmak",
+"Enerji yüksekken\nbitirmek"
+],
+[
+"Belirsiz\nsüre",
+"Baştan süreyi\nsöylemek"
+]
+],
+"id": "2027-02-19_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Güzel yerde bitir, yarın yine gelsinler ⏱️\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-19_reel1": {
+"tip": "s",
+"kanca": "Hangisi olmadan\nyapamazsın?",
+"cap": "Evden çıkarken hangisine geri dönersin? 🔌",
+"c": [
+[
+"Kulaklık",
+"kulaklik"
+],
+[
+"Şarj\naleti",
+"pil"
+]
+],
+"id": "2027-02-19_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Evden çıkarken hangisine geri dönersin? 🔌\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-20_reel0": {
+"tip": "m",
+"kanca": "Yayını sadece\nannem izleyince",
+"cap": "İlk ve en sadık izleyici 💜 Anneni etiketle.",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:06:00",
+"canli": 1,
+"izl": "1",
+"soz": "Bir izleyicim var."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:06:10",
+"canli": 1,
+"izl": "1",
+"soz": "ANNE, SEN MİSİN?",
+"fx": "zoom"
+},
+{
+"p": "n",
+"d": 3.2,
+"saat": "00:06:20",
+"canli": 1,
+"izl": "1",
+"soz": "Baş tacımsın!",
+"fx": "konfeti",
+"chat": [
+"Üstünü ört yavrum",
+"Yemek yedin mi?"
+]
+}
+],
+"id": "2027-02-20_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İlk ve en sadık izleyici 💜 Anneni etiketle.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-20_reel1": {
+"tip": "q",
+"kanca": "Konuşurken \"şey\"\ndemeyi nasıl azaltırım?",
+"cap": "Şey… nasıl desek… kaydet bunu 😄",
+"c": [
+[
+"Yavaşla",
+"Acele\netme",
+"saat"
+],
+[
+"Sus",
+"Kısa duraklama\nnormal",
+"carpi"
+],
+[
+"Dinle",
+"Kendini\nkaydet",
+"mikrofon"
+]
+],
+"id": "2027-02-20_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Şey… nasıl desek… kaydet bunu 😄\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-21_reel0": {
+"tip": "s",
+"kanca": "Sohbette hangi\nkonu?",
+"cap": "Bu akşam ne konuşalım? A ya da B yaz.",
+"c": [
+[
+"Diziler",
+"kamera"
+],
+[
+"Yemekler",
+"fincan"
+]
+],
+"id": "2027-02-21_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bu akşam ne konuşalım? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-21_reel1": {
+"tip": "l",
+"kanca": "Kulaklık nasıl\nkullanılır?",
+"cap": "Kulakların sana ömür boyu lazım 🎧",
+"c": [
+[
+"Ses\nsonuna kadar",
+"Orta\nseviye"
+],
+[
+"Saatlerce\nara vermeden",
+"Arada kulağını\ndinlendir"
+]
+],
+"id": "2027-02-21_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Kulakların sana ömür boyu lazım 🎧\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-22_reel0": {
+"tip": "q",
+"kanca": "Yeni biri gelince\nne demeliyim?",
+"cap": "10 saniyede yayına dahil et 👋 Kaydet.",
+"c": [
+[
+"Karşıla",
+"Adıyla\nselamla",
+"kisi"
+],
+[
+"Özetle",
+"Konuyu tek\ncümlede anlat",
+"belge"
+],
+[
+"Kat",
+"Fikrini\nsor",
+"soru"
+]
+],
+"id": "2027-02-22_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "10 saniyede yayına dahil et 👋 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-22_reel1": {
+"tip": "m",
+"kanca": "\"Bir şey soracağım\"\nyazıp kaybolan",
+"cap": "O soru hâlâ cevap bekliyor 😂 Bunu yapan arkadaşını etiketle.",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:19:00",
+"canli": 1,
+"izl": "30",
+"soz": "Sor tabii!"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:24:00",
+"canli": 1,
+"izl": "30",
+"soz": "Bekliyorum…",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:59:00",
+"canli": 1,
+"izl": "28",
+"soz": "SORU NEYDİ?!",
+"fx": "shake",
+"chat": [
+"Unuttum 😂",
+"Yarın sorarım"
+]
+}
+],
+"id": "2027-02-22_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "O soru hâlâ cevap bekliyor 😂 Bunu yapan arkadaşını etiketle.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-23_reel0": {
+"tip": "s",
+"kanca": "Uyumadan önce\nhangisi?",
+"cap": "\"Bir video daha\" ekibi, kaç kişiyiz? 😂",
+"c": [
+[
+"Bir video\ndaha",
+"telefon"
+],
+[
+"Hemen\nuyku",
+"ay"
+]
+],
+"id": "2027-02-23_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "\"Bir video daha\" ekibi, kaç kişiyiz? 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-23_reel1": {
+"tip": "q",
+"kanca": "Yayın öncesi\nses nasıl ısınır?",
+"cap": "Sesin de ısınmaya ihtiyacı var 🎤",
+"c": [
+[
+"Su",
+"Ilık su iç",
+"fincan"
+],
+[
+"Nefes",
+"5 derin\nnefes al",
+"yildiz"
+],
+[
+"Ses",
+"Bir şarkı\nmırıldan",
+"nota"
+]
+],
+"id": "2027-02-23_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sesin de ısınmaya ihtiyacı var 🎤\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-24_reel0": {
+"tip": "m",
+"kanca": "Hesap makinesiyle\nuyku hesabı",
+"cap": "Matematiğin en acı konusu 😂 Dün kaç saat uyudun?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "02:00",
+"soz": "Şimdi yatsam\n6 saat."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "03:00",
+"soz": "Şimdi yatsam\n5 saat.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "05:30",
+"soz": "ŞİMDİ YATSAM\nKALKIYORUM!",
+"fx": "shake"
+}
+],
+"id": "2027-02-24_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Matematiğin en acı konusu 😂 Dün kaç saat uyudun?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-24_reel1": {
+"tip": "l",
+"kanca": "Kameraya nasıl\nalışılır?",
+"cap": "Her gün 1 dakika video, 1 haftada fark 🎥",
+"c": [
+[
+"Yayında\nilk kez denemek",
+"Önce kendine\nvideo çekmek"
+],
+[
+"Kendini\neleştirmek",
+"İyi yaptığını\nnot etmek"
+]
+],
+"id": "2027-02-24_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Her gün 1 dakika video, 1 haftada fark 🎥\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-25_reel0": {
+"tip": "q",
+"kanca": "Tek başına\nyayın sıkıcı mı?",
+"cap": "Tek kişisin ama yalnız değilsin 💜",
+"c": [
+[
+"Cevap",
+"Hayır",
+"tik"
+],
+[
+"Neden",
+"Sohbet eden\nizleyen var",
+"balon"
+],
+[
+"İpucu",
+"Aklındakini\nsesli düşün",
+"mikrofon"
+]
+],
+"id": "2027-02-25_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Tek kişisin ama yalnız değilsin 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-25_reel1": {
+"tip": "m",
+"kanca": "Yayında gözlük\narayan ben",
+"cap": "Telefonla telefon arayanlar da buraya 😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:11:00",
+"canli": 1,
+"izl": "23",
+"soz": "Gözlüğümü\ngördünüz mü?"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:13:00",
+"canli": 1,
+"izl": "23",
+"soz": "Her yere baktım.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:13:20",
+"canli": 1,
+"izl": "35",
+"soz": "KAFAMDAYMIŞ!",
+"chat": [
+"3 dakikadır yazıyoruz 😂",
+"Okumadın ki"
+]
+}
+],
+"id": "2027-02-25_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Telefonla telefon arayanlar da buraya 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-26_reel0": {
+"tip": "l",
+"kanca": "Yayında gizlilik\nnasıl korunur?",
+"cap": "Güvenlik ayrıntıda gizli 🛡️ Kaydet, paylaş.",
+"c": [
+[
+"Konumunu\nsöylemek",
+"Şehir adıyla\nyetinmek"
+],
+[
+"Ekranı olduğu\ngibi göstermek",
+"Önce bildirimleri\nkapatmak"
+]
+],
+"id": "2027-02-26_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Güvenlik ayrıntıda gizli 🛡️ Kaydet, paylaş.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-26_reel1": {
+"tip": "s",
+"kanca": "Hangi süper güç\nsenin olsun?",
+"cap": "Seç bakalım ✨ A mı B mi?",
+"c": [
+[
+"Hiç\nuyumamak",
+"saat"
+],
+[
+"Hiç\nunutmamak",
+"belge"
+]
+],
+"id": "2027-02-26_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Seç bakalım ✨ A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-27_reel0": {
+"tip": "m",
+"kanca": "Mikrofonu kapalı\nunutunca",
+"cap": "Sır, sır olarak kaldı 🤐😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:02:00",
+"canli": 1,
+"izl": "20",
+"soz": "Bugün size hayatımın\nsırrını anlattım."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:09:00",
+"canli": 1,
+"izl": "25",
+"soz": "Neden tepki yok?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:09:10",
+"canli": 1,
+"izl": "25",
+"soz": "MİKROFON KAPALI!",
+"fx": "shake",
+"chat": [
+"7 dakika izledik 😂",
+"Bir daha anlat"
+]
+}
+],
+"id": "2027-02-27_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Sır, sır olarak kaldı 🤐😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-27_reel1": {
+"tip": "q",
+"kanca": "Yayında ne\ngiymeli?",
+"cap": "İnce çizgiler kamerada titrer, bunu biliyor muydun? 👕",
+"c": [
+[
+"Renk",
+"Düz renk\nseç",
+"yildiz"
+],
+[
+"Desen",
+"İnce çizgiden\nkaçın",
+"carpi"
+],
+[
+"Rahatlık",
+"Kendin gibi\nhisset",
+"kalp"
+]
+],
+"id": "2027-02-27_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İnce çizgiler kamerada titrer, bunu biliyor muydun? 👕\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-28_reel0": {
+"tip": "s",
+"kanca": "Yayıncı olsan\nhangisi?",
+"cap": "İkisi de olur 💜 Sen hangisisin?",
+"c": [
+[
+"Yüzünü\ngösteren",
+"kisi"
+],
+[
+"Sadece\nsesiyle",
+"mikrofon"
+]
+],
+"id": "2027-02-28_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İkisi de olur 💜 Sen hangisisin?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-02-28_reel1": {
+"tip": "l",
+"kanca": "Eleştiri nasıl\nokunur?",
+"cap": "Her eleştiri kötü değildir 🌱",
+"c": [
+[
+"Hepsini\nkişisel almak",
+"İşe yarayanı\nayırmak"
+],
+[
+"Hemen\nsavunmak",
+"Teşekkür edip\ndüşünmek"
+]
+],
+"id": "2027-02-28_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Her eleştiri kötü değildir 🌱\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-01_reel0": {
+"tip": "q",
+"kanca": "İzleyici azken\nne yapmalı?",
+"cap": "Az izleyici, gerçek sohbet demek 🌱",
+"c": [
+[
+"Tutum",
+"Kalabalık gibi\nkonuş",
+"mikrofon"
+],
+[
+"Fırsat",
+"Herkesle tek tek\nsohbet et",
+"balon"
+],
+[
+"Sabır",
+"Aynı saatte\ndevam et",
+"saat"
+]
+],
+"id": "2027-03-01_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Az izleyici, gerçek sohbet demek 🌱\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-01_reel1": {
+"tip": "m",
+"kanca": "Aynı şakayı\nikinci kez yapınca",
+"cap": "Sevilen şaka eskimez, biz öyle diyoruz 😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:21:00",
+"canli": 1,
+"izl": "32",
+"soz": "Bir şaka daha!"
+},
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:21:10",
+"canli": 1,
+"izl": "32",
+"soz": "Aynı şaka ama\nbu sefer hızlı!"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:21:20",
+"canli": 1,
+"izl": "30",
+"soz": "Tamam, bitti.",
+"chat": [
+"Dün de anlattın 😂",
+"Yine güldüm ama"
+]
+}
+],
+"id": "2027-03-01_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sevilen şaka eskimez, biz öyle diyoruz 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-02_reel0": {
+"tip": "s",
+"kanca": "Hangisini daha\nçok yaparsın?",
+"cap": "A diyenler bugün bir istisna yapsın 😄",
+"c": [
+[
+"Beğenip\ngeçerim",
+"kalp"
+],
+[
+"Yorum\nyazarım",
+"balon"
+]
+],
+"id": "2027-03-02_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "A diyenler bugün bir istisna yapsın 😄\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-02_reel1": {
+"tip": "q",
+"kanca": "Yayın konusu\nnereden bulunur?",
+"cap": "Konu her yerde 💡 Bugün başına ne geldi?",
+"c": [
+[
+"Gün",
+"Bugün başına\ngeleni anlat",
+"takvim"
+],
+[
+"Soru",
+"İzleyenin\nsorusunu al",
+"soru"
+],
+[
+"Anı",
+"Çocukluk anını\nanlat",
+"kalp"
+]
+],
+"id": "2027-03-02_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Konu her yerde 💡 Bugün başına ne geldi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-03_reel0": {
+"tip": "m",
+"kanca": "Yayında saat\n3 olunca",
+"cap": "Gece ekibi, burada mısınız? 🌙",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:00",
+"canli": 1,
+"izl": "55",
+"soz": "Herkes uyanık mı?"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "03:00",
+"canli": 1,
+"izl": "48",
+"soz": "Kimse gitmiyor mu?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "03:10",
+"canli": 1,
+"izl": "49",
+"soz": "BİRİ DAHA GELDİ!",
+"chat": [
+"Uyku kaçtı 😂",
+"Çay koydum"
+]
+}
+],
+"id": "2027-03-03_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Gece ekibi, burada mısınız? 🌙\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-03_reel1": {
+"tip": "l",
+"kanca": "Yayın fikri\nnasıl saklanır?",
+"cap": "En iyi fikir duşta çıkar 🚿😄 Not al.",
+"c": [
+[
+"Akılda\ntutmak",
+"Telefona\nnot almak"
+],
+[
+"Mükemmel fikri\nbeklemek",
+"Küçük fikri\ndenemek"
+]
+],
+"id": "2027-03-03_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "En iyi fikir duşta çıkar 🚿😄 Not al.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-04_reel0": {
+"tip": "q",
+"kanca": "Göz yorgunluğu\nnasıl azalır?",
+"cap": "Gözlerin de dinlensin 👀 Şimdi uzağa bak!",
+"c": [
+[
+"Mola",
+"20 dakikada bir\nuzağa bak",
+"saat"
+],
+[
+"Ekran",
+"Parlaklığı\nkıs",
+"telefon"
+],
+[
+"Oda",
+"Karanlıkta\ndurma",
+"halkaisik"
+]
+],
+"id": "2027-03-04_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Gözlerin de dinlensin 👀 Şimdi uzağa bak!\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-04_reel1": {
+"tip": "m",
+"kanca": "Hava durumu\nkonuşmayı kurtarınca",
+"cap": "Sohbetin değişmez kurtarıcısı 🌤️ Sizde hava nasıl?",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:18:00",
+"canli": 1,
+"izl": "26",
+"soz": "…"
+},
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:18:06",
+"canli": 1,
+"izl": "26",
+"soz": "Havalar da\nsoğudu değil mi?"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:18:15",
+"canli": 1,
+"izl": "40",
+"soz": "HERKES YAZIYOR!",
+"fx": "konfeti",
+"chat": [
+"Bizde kar var",
+"Burada güneşli 😂"
+]
+}
+],
+"id": "2027-03-04_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sohbetin değişmez kurtarıcısı 🌤️ Sizde hava nasıl?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-05_reel0": {
+"tip": "l",
+"kanca": "Birlikte yayın\nnasıl yapılır?",
+"cap": "İki kişi, iki kat eğlence 👯 Kiminle yayın açardın?",
+"c": [
+[
+"Söz\nkesmek",
+"Sırayla\nkonuşmak"
+],
+[
+"Hazırlıksız\nbaşlamak",
+"Konuyu önceden\npaylaşmak"
+]
+],
+"id": "2027-03-05_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İki kişi, iki kat eğlence 👯 Kiminle yayın açardın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-05_reel1": {
+"tip": "s",
+"kanca": "Müzik mi,\nsessizlik mi?",
+"cap": "Dinlenirken hangisi? A mı B mi?",
+"c": [
+[
+"Müzik",
+"nota"
+],
+[
+"Sessizlik",
+"ay"
+]
+],
+"id": "2027-03-05_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Dinlenirken hangisi? A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-06_reel0": {
+"tip": "m",
+"kanca": "Sahurda sessiz\nolmaya çalışırken",
+"cap": "O kapak hep düşer 😂 Sizin evde kim düşürüyor?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "04:20",
+"soz": "Kimseyi\nuyandırmayacağım."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "04:21",
+"soz": "ŞANGIRRR!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "04:22",
+"soz": "Tencere kapağı\nkendi düştü."
+}
+],
+"id": "2027-03-06_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "O kapak hep düşer 😂 Sizin evde kim düşürüyor?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-06_reel1": {
+"tip": "q",
+"kanca": "Yayında gülmek\nneden önemli?",
+"cap": "Şu an gülümse, fark göreceksin 😊",
+"c": [
+[
+"Ses",
+"Gülümseme\nduyulur",
+"mikrofon"
+],
+[
+"Etki",
+"İzleyen de\ngülümser",
+"kalp"
+],
+[
+"Sır",
+"Kendine\ngülebil",
+"yildiz"
+]
+],
+"id": "2027-03-06_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Şu an gülümse, fark göreceksin 😊\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-07_reel0": {
+"tip": "s",
+"kanca": "Mesajda hangisi\nsensin?",
+"cap": "\"Tamam\" diyenler A, destancılar B 😂",
+"c": [
+[
+"Tek kelime\nyazan",
+"carpi"
+],
+[
+"Destan\nyazan",
+"belge"
+]
+],
+"id": "2027-03-07_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 0,
+"resmi": 0,
+"metin": "\"Tamam\" diyenler A, destancılar B 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-07_reel1": {
+"tip": "l",
+"kanca": "Hevesin kaçınca\nne yapmalı?",
+"cap": "Ara vermek bırakmak değildir 💜",
+"c": [
+[
+"Tamamen\nbırakmak",
+"Birkaç gün\nara vermek"
+],
+[
+"Başkasıyla\nkıyaslamak",
+"Dünkü kendinle\nkıyaslamak"
+]
+],
+"id": "2027-03-07_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Ara vermek bırakmak değildir 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-08_reel0": {
+"tip": "q",
+"kanca": "8 Mart Dünya\nKadınlar Günü",
+"cap": "Yayında, evde, işte emek veren tüm kadınların günü kutlu olsun 💜",
+"c": [
+[
+"Bugün",
+"Emeğin\ngörünsün",
+"cicek"
+],
+[
+"Her gün",
+"Sesin\nduyulsun",
+"mikrofon"
+],
+[
+"Bizden",
+"Kutlu\nolsun",
+"kalp"
+]
+],
+"id": "2027-03-08_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "20:30",
+"sade": 1,
+"resmi": 0,
+"metin": "Yayında, evde, işte emek veren tüm kadınların günü kutlu olsun 💜\n\n#PayziLive"
+},
+"2027-03-08_reel1": {
+"tip": "m",
+"kanca": "Bayram temizliği\nbitince ben",
+"cap": "Arife günü evin kahramanı 🧹 Etiketle, hakkını ver.",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Sadece bir\ntoz alacağım."
+},
+{
+"p": "f",
+"d": 2.5,
+"soz": "Perdeler de\nyıkandı.",
+"fx": "zoom"
+},
+{
+"p": "s",
+"d": 3.2,
+"fx": "zzz"
+}
+],
+"id": "2027-03-08_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "22:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Arife günü evin kahramanı 🧹 Etiketle, hakkını ver.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-09_reel0": {
+"tip": "s",
+"kanca": "Bayramda sen\nhangisisin?",
+"cap": "İyi bayramlar 💜 Bu bayram neredesin?",
+"c": [
+[
+"Gezen",
+"gunes"
+],
+[
+"Misafir\nağırlayan",
+"fincan"
+]
+],
+"id": "2027-03-09_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "18:30",
+"son": "Bayram sohbetinde\nbuluşalım",
+"sade": 0,
+"resmi": 0,
+"metin": "İyi bayramlar 💜 Bu bayram neredesin?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-09_reel1": {
+"tip": "q",
+"kanca": "İyi bayramlar!\nBugün ne yapmalı?",
+"cap": "Ramazan Bayramınız kutlu olsun 💜 İlk kimi aradın?",
+"c": [
+[
+"Önce",
+"Bir büyüğünü\nara",
+"telefon"
+],
+[
+"Sonra",
+"Tatlıdan\nbir tane daha",
+"hediye"
+],
+[
+"Akşam",
+"Sevdiklerinle\nsohbet et",
+"balon"
+]
+],
+"id": "2027-03-09_reel1",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "21:00",
+"son": "Bayram sohbetinde\nbuluşalım",
+"sade": 1,
+"resmi": 0,
+"metin": "Ramazan Bayramınız kutlu olsun 💜 İlk kimi aradın?\n\n#PayziLive"
+},
+"2027-03-10_reel0": {
+"tip": "m",
+"kanca": "Bayramda \"ne zaman…\"\nsorusu gelince",
+"cap": "Soruyu baklavayla geçiştiren ekip 😂 Sana en çok ne soruldu?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Bayramınız\nmübarek olsun!"
+},
+{
+"p": "f",
+"d": 2.5,
+"soz": "Ne zaman mı?\nNeyi?",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"soz": "BAKLAVA VAR MI?",
+"fx": "shake"
+}
+],
+"id": "2027-03-10_reel0",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "18:30",
+"son": "Bayram sohbetinde\nbuluşalım",
+"sade": 0,
+"resmi": 0,
+"metin": "Soruyu baklavayla geçiştiren ekip 😂 Sana en çok ne soruldu?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-10_reel1": {
+"tip": "l",
+"kanca": "Bayram mesajı\nnasıl yazılır?",
+"cap": "Bir telefon, on mesaja bedel 📞 İyi bayramlar.",
+"c": [
+[
+"Kopyala\nyapıştır",
+"Adını yazıp\nbir cümle ekle"
+],
+[
+"Toplu\nmesaj",
+"Bir büyüğünü\naramak"
+]
+],
+"id": "2027-03-10_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "21:00",
+"son": "Bayram sohbetinde\nbuluşalım",
+"sade": 0,
+"resmi": 0,
+"metin": "Bir telefon, on mesaja bedel 📞 İyi bayramlar.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-11_reel0": {
+"tip": "q",
+"kanca": "Bayram anısını\nnasıl anlatırsın?",
+"cap": "Çocukluk bayramından tek kelime yaz 🍬",
+"c": [
+[
+"Kim vardı?",
+"Kalabalığı\nanlat",
+"kisi"
+],
+[
+"Ne oldu?",
+"Komik anı\nseç",
+"yildiz"
+],
+[
+"Sor",
+"Sizde nasıldı?\nde",
+"soru"
+]
+],
+"id": "2027-03-11_reel0",
+"tema": "ramazan",
+"fon": "amber",
+"saat": "18:30",
+"son": "Bayram sohbetinde\nbuluşalım",
+"sade": 0,
+"resmi": 0,
+"metin": "Çocukluk bayramından tek kelime yaz 🍬\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-11_reel1": {
+"tip": "m",
+"kanca": "Bayram şekerini\nsayan ben",
+"cap": "Kutunun dibi hep sürpriz 🍬 Çikolatalı mı, meyveli mi?",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Sadece bir tane\nalacağım."
+},
+{
+"p": "f",
+"d": 2.5,
+"soz": "Bu da ikinci\nilk şeker.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"soz": "KUTU BİTMİŞ!",
+"fx": "shake"
+}
+],
+"id": "2027-03-11_reel1",
+"tema": "ramazan",
+"fon": "gul",
+"saat": "21:00",
+"son": "Bayram sohbetinde\nbuluşalım",
+"sade": 0,
+"resmi": 0,
+"metin": "Kutunun dibi hep sürpriz 🍬 Çikolatalı mı, meyveli mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-12_reel0": {
+"tip": "l",
+"kanca": "Gün ışığında\nnasıl çekilir?",
+"cap": "Bedava stüdyo ışığı ☀️ Kaydet.",
+"c": [
+[
+"Güneşe\nsırtını dönmek",
+"Güneşi yandan\nalmak"
+],
+[
+"Öğle\ngüneşi",
+"Sabah ya da\nakşamüstü"
+]
+],
+"id": "2027-03-12_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bedava stüdyo ışığı ☀️ Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-12_reel1": {
+"tip": "s",
+"kanca": "Bahar mı,\nkış mı?",
+"cap": "Bahar geldi ama kışçılar buradaysa el kaldırsın 🌸",
+"c": [
+[
+"Bahar",
+"cicek"
+],
+[
+"Kış",
+"fincan"
+]
+],
+"id": "2027-03-12_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Bahar geldi ama kışçılar buradaysa el kaldırsın 🌸\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-13_reel0": {
+"tip": "m",
+"kanca": "Balkonda yayın\naçınca",
+"cap": "Balkon yayını, sokağın sesiyle güzel 🥯",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:07:00",
+"canli": 1,
+"izl": "28",
+"soz": "Ne güzel,\nkuş sesleri."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:07:06",
+"canli": 1,
+"izl": "28",
+"soz": "SİMİTÇİİİ!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:07:20",
+"canli": 1,
+"izl": "36",
+"soz": "Reklam arası\nbitti.",
+"chat": [
+"İki tane alsaydın 😂",
+"Susamlı olsun"
+]
+}
+],
+"id": "2027-03-13_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Balkon yayını, sokağın sesiyle güzel 🥯\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-13_reel1": {
+"tip": "q",
+"kanca": "Bahar yayını\nnasıl açılır?",
+"cap": "Bahar geldi, köşeni yenile 🌸 Kaydet.",
+"c": [
+[
+"Işık",
+"Gün ışığını\nkullan",
+"gunes"
+],
+[
+"Yer",
+"Pencere önüne\ngeç",
+"cicek"
+],
+[
+"Konu",
+"Yeni başlangıçları\nkonuş",
+"balon"
+]
+],
+"id": "2027-03-13_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Bahar geldi, köşeni yenile 🌸 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-14_reel0": {
+"tip": "s",
+"kanca": "Yayını nereden\nizlersin?",
+"cap": "Şu an neredesin? A ya da B yaz.",
+"c": [
+[
+"Yatakta",
+"ay"
+],
+[
+"Yolda",
+"kulaklik"
+]
+],
+"id": "2027-03-14_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Şu an neredesin? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-14_reel1": {
+"tip": "l",
+"kanca": "Yeni başlayana\nne denir?",
+"cap": "İlk destek unutulmaz 🌱 Birini etiketle.",
+"c": [
+[
+"\"Kolay ki\"\ndemek",
+"\"İlkinde ben de\nzorlandım\""
+],
+[
+"Eleştiriyle\nbaşlamak",
+"Güzel yanını\nsöylemek"
+]
+],
+"id": "2027-03-14_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İlk destek unutulmaz 🌱 Birini etiketle.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-15_reel0": {
+"tip": "q",
+"kanca": "Dışarıda yayın\nnasıl yapılır?",
+"cap": "Güneş var, sohbet var ☀️ Nereden yayın açardın?",
+"c": [
+[
+"Rüzgâr",
+"Mikrofonlu\nkulaklık tak",
+"kulaklik"
+],
+[
+"Bağlantı",
+"Önce kısa\ndeneme yap",
+"wifi"
+],
+[
+"Saygı",
+"Başkalarını\nçekme",
+"kalkan"
+]
+],
+"id": "2027-03-15_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Güneş var, sohbet var ☀️ Nereden yayın açardın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-15_reel1": {
+"tip": "m",
+"kanca": "Bahar yorgunluğu\nyayına yansıyınca",
+"cap": "Bahar geldi, uyku da geldi 🌸😴",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "18:30",
+"canli": 1,
+"izl": "25",
+"soz": "Bahar geldi,\nenerji doluyum!"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "18:32",
+"canli": 1,
+"izl": "25",
+"soz": "Enerji…",
+"fx": "zoom"
+},
+{
+"p": "s",
+"d": 3.2,
+"saat": "18:35",
+"canli": 1,
+"izl": "33",
+"fx": "zzz",
+"chat": [
+"Bahar çarptı 😂",
+"Battaniye getirin"
+]
+}
+],
+"id": "2027-03-15_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Bahar geldi, uyku da geldi 🌸😴\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-16_reel0": {
+"tip": "s",
+"kanca": "Sabah insanı mı,\ngece insanı mı?",
+"cap": "Alarmına bakıp cevapla ⏰ A mı B mi?",
+"c": [
+[
+"Sabah",
+"gunes"
+],
+[
+"Gece",
+"ay"
+]
+],
+"id": "2027-03-16_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Alarmına bakıp cevapla ⏰ A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-16_reel1": {
+"tip": "q",
+"kanca": "Topluluk nasıl\nkurulur?",
+"cap": "Kalabalık değil, topluluk 💜",
+"c": [
+[
+"Başla",
+"İlk 10 kişiyi\ntanı",
+"kisi"
+],
+[
+"Gelenek",
+"Ortak bir\nşaka bul",
+"yildiz"
+],
+[
+"Değer",
+"Saygıyı\nkoru",
+"kalkan"
+]
+],
+"id": "2027-03-16_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Kalabalık değil, topluluk 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-17_reel0": {
+"tip": "m",
+"kanca": "Yayında arı\ngirince",
+"cap": "Sakin kalın diyenler ilk kaçanlar 🐝😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:12:00",
+"canli": 1,
+"izl": "30",
+"soz": "Sakin bir\nsohbet yapalım."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:12:03",
+"canli": 1,
+"izl": "30",
+"soz": "ARI! ARI! ARI!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:15:00",
+"canli": 1,
+"izl": "44",
+"soz": "Yayını ona bıraktım.",
+"chat": [
+"Arı daha sakin 😂",
+"Vız da vız"
+]
+}
+],
+"id": "2027-03-17_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Sakin kalın diyenler ilk kaçanlar 🐝😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-17_reel1": {
+"tip": "l",
+"kanca": "Yayın notu\nnasıl hazırlanır?",
+"cap": "Gözün kaymasın, sohbet akmasın diye bir şey yok 😄 Kaydet.",
+"c": [
+[
+"Metni\nokumak",
+"Üç başlık\nyazmak"
+],
+[
+"Notu masaya\nkoymak",
+"Kamera yanına\nyapıştırmak"
+]
+],
+"id": "2027-03-17_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Gözün kaymasın, sohbet akmasın diye bir şey yok 😄 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-18_reel0": {
+"tip": "q",
+"kanca": "18 Mart\nÇanakkale Zaferi",
+"cap": "18 Mart Çanakkale Zaferi’nin yıl dönümünde şehitlerimizi saygı ve minnetle anıyoruz.",
+"c": [
+[
+"1915",
+"Çanakkale\ngeçilmez",
+"yildiz"
+],
+[
+"Bugün",
+"Saygıyla\nanıyoruz",
+"cicek"
+],
+[
+"Her zaman",
+"Minnetle\nhatırlıyoruz",
+"kalp"
+]
+],
+"id": "2027-03-18_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 1,
+"resmi": 1,
+"metin": "18 Mart Çanakkale Zaferi’nin yıl dönümünde şehitlerimizi saygı ve minnetle anıyoruz.\n\n#PayziLive #18MartÇanakkaleZaferi"
+},
+"2027-03-18_reel1": {
+"tip": "l",
+"kanca": "Bağlantı kopunca\nne yapmalı?",
+"cap": "Kopan yayın, güzel hikâye olur 📶",
+"c": [
+[
+"Moral\nbozmak",
+"Gülüp\ndevam etmek"
+],
+[
+"Hiç haber\nvermemek",
+"Neler olduğunu\nanlatmak"
+]
+],
+"id": "2027-03-18_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Kopan yayın, güzel hikâye olur 📶\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-19_reel0": {
+"tip": "m",
+"kanca": "\"Spora başlıyorum\"\ndiyen ben",
+"cap": "Pazartesi hep bir sonraki hafta 🏃😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"soz": "Pazartesi\nbaşlıyorum."
+},
+{
+"p": "f",
+"d": 2.5,
+"soz": "Hangi pazartesi\ndemedim.",
+"fx": "zoom"
+},
+{
+"p": "n",
+"d": 3.2,
+"saat": "20:00",
+"canli": 1,
+"izl": "38",
+"soz": "Parmak sporu\nyapıyorum!",
+"chat": [
+"Yorum yazmak da spor 😂",
+"Kaç set?"
+]
+}
+],
+"id": "2027-03-19_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Pazartesi hep bir sonraki hafta 🏃😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-19_reel1": {
+"tip": "s",
+"kanca": "Hangisini önce\nyaparsın?",
+"cap": "Hepimiz cevabı biliyoruz 😂 A mı B mi?",
+"c": [
+[
+"Kahvaltı",
+"fincan"
+],
+[
+"Telefona\nbakmak",
+"telefon"
+]
+],
+"id": "2027-03-19_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Hepimiz cevabı biliyoruz 😂 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-20_reel0": {
+"tip": "m",
+"kanca": "Oda toplamadan\nyayın açınca",
+"cap": "Kadrajın dışı ayrı bir dünya 🧦😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:03:00",
+"canli": 1,
+"izl": "21",
+"soz": "Sadece bu köşe\ndüzenli."
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:03:05",
+"canli": 1,
+"izl": "21",
+"soz": "KAMERA DÜŞTÜ!",
+"fx": "shake"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:03:15",
+"canli": 1,
+"izl": "45",
+"soz": "Gördüklerinizi\nunutun.",
+"chat": [
+"O sandalye mi dağ mı? 😂",
+"Hepimiz öyleyiz"
+]
+}
+],
+"id": "2027-03-20_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kadrajın dışı ayrı bir dünya 🧦😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-20_reel1": {
+"tip": "q",
+"kanca": "Yayın köşesi\nnasıl yenilenir?",
+"cap": "Bahar temizliği yayına da yakışır 🌿",
+"c": [
+[
+"Az eşya",
+"Üç parça\nyeter",
+"hediye"
+],
+[
+"Renk",
+"Tek bir\nrenk seç",
+"yildiz"
+],
+[
+"Canlılık",
+"Bir bitki\nekle",
+"cicek"
+]
+],
+"id": "2027-03-20_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Bahar temizliği yayına da yakışır 🌿\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-21_reel0": {
+"tip": "s",
+"kanca": "Yayında hangi\noyun?",
+"cap": "Bu hafta hangisini oynayalım? A ya da B yaz.",
+"c": [
+[
+"Kelime\noyunu",
+"belge"
+],
+[
+"Müzik\ntahmini",
+"nota"
+]
+],
+"id": "2027-03-21_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bu hafta hangisini oynayalım? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-21_reel1": {
+"tip": "l",
+"kanca": "Alışkanlık nasıl\noturur?",
+"cap": "İki gün üst üste kaçırma, yeter 📅",
+"c": [
+[
+"Büyük\nbaşlamak",
+"Küçük\nbaşlamak"
+],
+[
+"Bir gün kaçınca\nbırakmak",
+"Ertesi gün\ndevam etmek"
+]
+],
+"id": "2027-03-21_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İki gün üst üste kaçırma, yeter 📅\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-22_reel0": {
+"tip": "q",
+"kanca": "Daha akıcı\nnasıl konuşurum?",
+"cap": "Günde 5 dakika, bir ayda fark 📖 Kaydet.",
+"c": [
+[
+"Oku",
+"Her gün 5 dakika\nsesli oku",
+"belge"
+],
+[
+"Kaydet",
+"Kendini\ndinle",
+"mikrofon"
+],
+[
+"Yavaşla",
+"Cümleni\nbitir",
+"saat"
+]
+],
+"id": "2027-03-22_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Günde 5 dakika, bir ayda fark 📖 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-22_reel1": {
+"tip": "m",
+"kanca": "Yeni kelime\nöğrenince ben",
+"cap": "Günün kelimesi her cümleye girer 😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:10:00",
+"canli": 1,
+"izl": "27",
+"soz": "Bu gerçekten\nfevkalade."
+},
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:10:20",
+"canli": 1,
+"izl": "27",
+"soz": "Fevkalade bir\nfevkaladelik!"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:11:00",
+"canli": 1,
+"izl": "31",
+"soz": "Anlamı neydi?",
+"chat": [
+"Fevkalade soru 😂",
+"Sözlük lazım"
+]
+}
+],
+"id": "2027-03-22_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Günün kelimesi her cümleye girer 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-23_reel0": {
+"tip": "s",
+"kanca": "Hediye olarak\nhangisi?",
+"cap": "İkisi de içten olunca güzel 💜 A mı B mi?",
+"c": [
+[
+"Sürpriz\nkutu",
+"hediye"
+],
+[
+"Güzel bir\nmesaj",
+"balon"
+]
+],
+"id": "2027-03-23_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "İkisi de içten olunca güzel 💜 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-23_reel1": {
+"tip": "q",
+"kanca": "Yayında soru\nyağarsa ne yapmalı?",
+"cap": "Güzel dert 😄 Sen olsan ilk ne sorardın?",
+"c": [
+[
+"Seç",
+"Birini oku,\ncevapla",
+"soru"
+],
+[
+"Topla",
+"Benzerleri\nbirleştir",
+"belge"
+],
+[
+"Söz ver",
+"Kalanı yarına\nbırak",
+"takvim"
+]
+],
+"id": "2027-03-23_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Güzel dert 😄 Sen olsan ilk ne sorardın?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-24_reel0": {
+"tip": "m",
+"kanca": "Yayında sır\nverince",
+"cap": "Sır dediğin yayında verilir 🤫😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:29:00",
+"canli": 1,
+"izl": "40",
+"soz": "Aramızda kalsın…"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:29:05",
+"canli": 1,
+"izl": "40",
+"soz": "Sadece 40 kişiyiz.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:29:10",
+"canli": 1,
+"izl": "85",
+"soz": "85 OLDUNUZ!",
+"fx": "shake",
+"chat": [
+"Kimseye söylemeyiz 😂",
+"Kayıttayız"
+]
+}
+],
+"id": "2027-03-24_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Sır dediğin yayında verilir 🤫😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-24_reel1": {
+"tip": "l",
+"kanca": "Sohbete nasıl\nkatılırsın?",
+"cap": "İzleyen de yayının parçası 💬",
+"c": [
+[
+"\"sa\"\nyazıp gitmek",
+"Konuya bir\ncümle eklemek"
+],
+[
+"Üst üste\nyazmak",
+"Cevabı\nbeklemek"
+]
+],
+"id": "2027-03-24_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "İzleyen de yayının parçası 💬\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-25_reel0": {
+"tip": "q",
+"kanca": "Enerjim düşükse\nyayın açmalı mıyım?",
+"cap": "Her gün coşkulu olmak zorunda değilsin 💜",
+"c": [
+[
+"Dinle",
+"Yorgunsan\ndinlen",
+"pil"
+],
+[
+"Alternatif",
+"Sakin sohbet\nyap",
+"fincan"
+],
+[
+"Haber ver",
+"Kısa süreceğini\nsöyle",
+"saat"
+]
+],
+"id": "2027-03-25_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Her gün coşkulu olmak zorunda değilsin 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-25_reel1": {
+"tip": "m",
+"kanca": "Sessiz sinema\noynayınca",
+"cap": "Anlatan haklı, anlamayan da haklı 🐘",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:23:00",
+"canli": 1,
+"izl": "35",
+"soz": "…"
+},
+{
+"p": "o",
+"d": 2.5,
+"saat": "00:23:06",
+"canli": 1,
+"izl": "35",
+"soz": "…!",
+"fx": "dans"
+},
+{
+"p": "f",
+"d": 3.2,
+"saat": "00:23:20",
+"canli": 1,
+"izl": "39",
+"soz": "FİL dedim, FİL!",
+"chat": [
+"Tren sandım 😂",
+"Çok belliydi (değildi)"
+]
+}
+],
+"id": "2027-03-25_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Anlatan haklı, anlamayan da haklı 🐘\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-26_reel0": {
+"tip": "l",
+"kanca": "Ekran süresi\nnasıl dengelenir?",
+"cap": "Yayın güzel, denge daha güzel 💜",
+"c": [
+[
+"Yemekte\ntelefon",
+"Yemekte\nsohbet"
+],
+[
+"Yatakta\nkaydırmak",
+"Telefonu uzağa\nkoymak"
+]
+],
+"id": "2027-03-26_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Yayın güzel, denge daha güzel 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-26_reel1": {
+"tip": "s",
+"kanca": "Karar verirken\nhangisisin?",
+"cap": "B diyenler, cevabı yazmak kaç dakika sürdü? 😂",
+"c": [
+[
+"Hızlı",
+"saat"
+],
+[
+"Kararsız",
+"soru"
+]
+],
+"id": "2027-03-26_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "B diyenler, cevabı yazmak kaç dakika sürdü? 😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-27_reel0": {
+"tip": "m",
+"kanca": "Uygulamayı kapatıp\ntekrar açan ben",
+"cap": "Parmak hafızası diye bir şey var 📱😂",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"soz": "Çok baktım,\nkapatıyorum."
+},
+{
+"p": "n",
+"d": 2.5,
+"soz": "Kapattım."
+},
+{
+"p": "o",
+"d": 3.2,
+"soz": "NEDEN YİNE\nAÇTIM?",
+"fx": "shake"
+}
+],
+"id": "2027-03-27_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Parmak hafızası diye bir şey var 📱😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-27_reel1": {
+"tip": "q",
+"kanca": "İzleyenler neden\nsessiz kalır?",
+"cap": "Sessiz izleyen de senin izleyenin 🎧 Bugün bir \"merhaba\" yaz.",
+"c": [
+[
+"Belki",
+"Dinlemeyi\nseviyorlar",
+"kulaklik"
+],
+[
+"Belki",
+"Çekiniyorlar",
+"kisi"
+],
+[
+"Çözüm",
+"Kolay bir\nsoru sor",
+"soru"
+]
+],
+"id": "2027-03-27_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Sessiz izleyen de senin izleyenin 🎧 Bugün bir \"merhaba\" yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-28_reel0": {
+"tip": "s",
+"kanca": "Tatilde hangisi?",
+"cap": "Bavul hazır 🧳 A mı B mi?",
+"c": [
+[
+"Deniz",
+"gunes"
+],
+[
+"Doğa",
+"cicek"
+]
+],
+"id": "2027-03-28_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bavul hazır 🧳 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-28_reel1": {
+"tip": "l",
+"kanca": "Sesin yorulunca\nne yapmalı?",
+"cap": "Fısıldamak da sesi yorar, biliyor muydun? 🎤",
+"c": [
+[
+"Fısıldamak",
+"Sesi\ndinlendirmek"
+],
+[
+"Buzlu\niçecek",
+"Ilık su\niçmek"
+]
+],
+"id": "2027-03-28_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Fısıldamak da sesi yorar, biliyor muydun? 🎤\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-29_reel0": {
+"tip": "q",
+"kanca": "Haftalık yayın\nplanı nasıl yapılır?",
+"cap": "Pazar akşamı 10 dakika yeter 📅 Kaydet.",
+"c": [
+[
+"Gün",
+"3 gün seç",
+"takvim"
+],
+[
+"Konu",
+"Her güne\nbir tema",
+"belge"
+],
+[
+"Boşluk",
+"Bir gün\nserbest",
+"yildiz"
+]
+],
+"id": "2027-03-29_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Pazar akşamı 10 dakika yeter 📅 Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-29_reel1": {
+"tip": "m",
+"kanca": "Yayında esprili\nisim takınca",
+"cap": "Yorumlara takma adını yaz, sofrayı kuralım 🍳",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:14:00",
+"canli": 1,
+"izl": "29",
+"soz": "Sen artık\nTurşu’sun."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:14:10",
+"canli": 1,
+"izl": "29",
+"soz": "Sen de Zeytin.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "00:14:20",
+"canli": 1,
+"izl": "42",
+"soz": "KAHVALTI\nOLDUK!",
+"fx": "konfeti",
+"chat": [
+"Ben Peynir olayım 😂",
+"Çayı kim koyuyor?"
+]
+}
+],
+"id": "2027-03-29_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Yorumlara takma adını yaz, sofrayı kuralım 🍳\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-30_reel0": {
+"tip": "s",
+"kanca": "Güne nasıl\nbaşlarsın?",
+"cap": "Bu sabah hangisiydi? A ya da B yaz.",
+"c": [
+[
+"Müzikle",
+"nota"
+],
+[
+"Sessizce",
+"fincan"
+]
+],
+"id": "2027-03-30_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Bu sabah hangisiydi? A ya da B yaz.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-30_reel1": {
+"tip": "q",
+"kanca": "Görüntü neden\nbulanık çıkar?",
+"cap": "Çoğu zaman tek sorun parmak izi 😄 Şimdi sil!",
+"c": [
+[
+"Mercek",
+"Kamerayı\nsil",
+"kamera"
+],
+[
+"Işık",
+"Odayı\naydınlat",
+"halkaisik"
+],
+[
+"Sabitlik",
+"Telefonu\nyasla",
+"telefon"
+]
+],
+"id": "2027-03-30_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Çoğu zaman tek sorun parmak izi 😄 Şimdi sil!\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-31_reel0": {
+"tip": "m",
+"kanca": "Kısa cevap\nveremeyen ben",
+"cap": "Kısaca dedi, bir saat sürdü ⏳😂",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:20:00",
+"canli": 1,
+"izl": "30",
+"soz": "Kısaca\nanlatayım."
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:55:00",
+"canli": 1,
+"izl": "29",
+"soz": "…ve o yıl\ntaşındık.",
+"fx": "zoom"
+},
+{
+"p": "o",
+"d": 3.2,
+"saat": "01:20:00",
+"canli": 1,
+"izl": "27",
+"soz": "SORU NEYDİ?",
+"chat": [
+"Saat kaçtı diye sordum 😂",
+"Güzel hikâyeydi"
+]
+}
+],
+"id": "2027-03-31_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Kısaca dedi, bir saat sürdü ⏳😂\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-03-31_reel1": {
+"tip": "l",
+"kanca": "Kendin olmak\nnasıl olur?",
+"cap": "Senden bir tane var ✨",
+"c": [
+[
+"Başkasını\ntaklit etmek",
+"İlham alıp\nkendin yapmak"
+],
+[
+"Hatanı\nsaklamak",
+"Hatana\ngülmek"
+]
+],
+"id": "2027-03-31_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Senden bir tane var ✨\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-01_reel0": {
+"tip": "q",
+"kanca": "Yayında duygusal\nanlar olur mu?",
+"cap": "Samimiyet güzel, sınırların da değerli 💜",
+"c": [
+[
+"Cevap",
+"Evet",
+"kalp"
+],
+[
+"Sınır",
+"İstediğin kadar\npaylaş",
+"kalkan"
+],
+[
+"Destek",
+"Zorlanırsan\nara ver",
+"fincan"
+]
+],
+"id": "2027-04-01_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Samimiyet güzel, sınırların da değerli 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-01_reel1": {
+"tip": "m",
+"kanca": "Yayında ilk kez\ngüldüğünde",
+"cap": "Neye güldüğünü bilmeden gülenler 😂 Etiketle.",
+"b": [
+{
+"p": "f",
+"d": 2.5,
+"saat": "00:05:00",
+"canli": 1,
+"izl": "20",
+"soz": "Bugün çok\nciddiyim."
+},
+{
+"p": "n",
+"d": 2.5,
+"saat": "00:05:10",
+"canli": 1,
+"izl": "20",
+"soz": "Çok… hihi…"
+},
+{
+"p": "n",
+"d": 3.2,
+"saat": "00:05:20",
+"canli": 1,
+"izl": "38",
+"soz": "DURAMIYORUM!",
+"fx": "dans",
+"chat": [
+"Bulaştı 😂",
+"Neye gülüyoruz?"
+]
+}
+],
+"id": "2027-04-01_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Neye güldüğünü bilmeden gülenler 😂 Etiketle.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-02_reel0": {
+"tip": "l",
+"kanca": "Yayında zaman\nnasıl geçer?",
+"cap": "Üç bölüm, su gibi akan yayın ⏱️ Kaydet.",
+"c": [
+[
+"Hep aynı\ntempo",
+"Sohbet, oyun,\nmola"
+],
+[
+"Saate\nbakıp durmak",
+"Bölümlere\nayırmak"
+]
+],
+"id": "2027-04-02_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Üç bölüm, su gibi akan yayın ⏱️ Kaydet.\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-02_reel1": {
+"tip": "s",
+"kanca": "Hangi rozet\nsenin olurdu?",
+"cap": "Rozetini seç, yakana tak 🏅",
+"c": [
+[
+"En çok\nkonuşan",
+"mikrofon"
+],
+[
+"En sadık\nizleyen",
+"kupa"
+]
+],
+"id": "2027-04-02_reel1",
+"tema": "bahar",
+"fon": "gok",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Rozetini seç, yakana tak 🏅\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-03_reel0": {
+"tip": "m",
+"kanca": "Herkes gidince\nben",
+"cap": "Son kalan, en iyi sohbet arkadaşıdır 💜",
+"b": [
+{
+"p": "n",
+"d": 2.5,
+"saat": "01:00",
+"canli": 1,
+"izl": "12",
+"soz": "İyi geceler herkese!"
+},
+{
+"p": "f",
+"d": 2.5,
+"saat": "01:05",
+"canli": 1,
+"izl": "1",
+"soz": "Sen neden\ngitmedin?",
+"fx": "zoom"
+},
+{
+"p": "n",
+"d": 3.2,
+"saat": "01:06",
+"canli": 1,
+"izl": "1",
+"soz": "O zaman\ndevam!",
+"fx": "konfeti",
+"chat": [
+"Uyuyamadım 😂",
+"Hadi anlat"
+]
+}
+],
+"id": "2027-04-03_reel0",
+"tema": "bahar",
+"fon": "nane",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Son kalan, en iyi sohbet arkadaşıdır 💜\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-03_reel1": {
+"tip": "q",
+"kanca": "Üç ayda neler\nöğrendik?",
+"cap": "Üç ay geçti 💜 En çok hangi ipucu işine yaradı?",
+"c": [
+[
+"Düzen",
+"Aynı saat\nişe yarar",
+"saat"
+],
+[
+"Sohbet",
+"Soru soran\nbağ kurar",
+"balon"
+],
+[
+"Sen",
+"Kendin olmak\nyeter",
+"yildiz"
+]
+],
+"id": "2027-04-03_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Üç ay geçti 💜 En çok hangi ipucu işine yaradı?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-04_reel0": {
+"tip": "s",
+"kanca": "Üç ayda en çok\nhangisi?",
+"cap": "Yeni videoları birlikte seçelim 💜 A mı B mi?",
+"c": [
+[
+"Mizah\nvideoları",
+"yildiz"
+],
+[
+"İpucu\nvideoları",
+"belge"
+]
+],
+"id": "2027-04-04_reel0",
+"tema": "bahar",
+"fon": "gok",
+"saat": "18:30",
+"sade": 0,
+"resmi": 0,
+"metin": "Yeni videoları birlikte seçelim 💜 A mı B mi?\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+},
+"2027-04-04_reel1": {
+"tip": "l",
+"kanca": "Yeni döneme\nnasıl başlanır?",
+"cap": "Yeni dönemde neyi geliştireceksin? 🌱",
+"c": [
+[
+"Sıfırdan\nbaşlamak",
+"İşe yarayanı\nsürdürmek"
+],
+[
+"Her şeyi\ndeğiştirmek",
+"Tek bir şeyi\ngeliştirmek"
+]
+],
+"id": "2027-04-04_reel1",
+"tema": "bahar",
+"fon": "nane",
+"saat": "21:00",
+"sade": 0,
+"resmi": 0,
+"metin": "Yeni dönemde neyi geliştireceksin? 🌱\n\nDetaylar için DM’den LİNK yaz 📩\n18+ | Başvuru koşulları geçerlidir.\n\n#PayziLive #canlıyayın #yayıncı"
+}
+}

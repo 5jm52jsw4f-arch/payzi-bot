@@ -20,7 +20,7 @@ concurrency:
 jobs:
   reel:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 350
     env:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
     steps:
